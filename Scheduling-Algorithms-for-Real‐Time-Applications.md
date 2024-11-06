@@ -20,11 +20,11 @@ Scheduling algorithms can be divided into two distinct groups: static scheduling
 
 The Rate Monotonic scheduling algorithm implements static-priority scheduling, which is a subset of static scheduling for which each task is assigned a fixed priority. The assigned priority is dependent on the frequency that task is run, with higher frequency tasks being assigned higher priorities. RM is considered an optimal scheduling algorithm, so if a set of tasks cannot be scheduled with RM, no other fixed-priority algorithm will be able to schedule them. Shown below is the schedulability test for RM scheduling, where U is the utilization factor, C_i is the worst-case execution time for task _i, T_i is the worst-case period of task _i having a deadline of 1 period later, and n is the number of tasks. As n approaches infinite, U approaches 0.7. This means that for a large number of tasks, RM scheduling can meet all deadlines when CPU utilization is under 70%
 
-![RMS](https://drive.google.com/drive/u/1/folders/1GIQCrMGV3gAdEatGiWabPphypYxcd8et)
+![RMS](https://github.com/suddenperpetuity/wiki_article/blob/main/wiki_pic1.png)
 
 The Earliest Deadline First scheduling algorithm is a dynamic priority scheduling algorithm. The assigned priority of each task depends on the task’s deadline, with tasks having a nearer deadline being assigned higher priorities. Each time a task finishes, the priority queue is searched for the task with the next deadline. The schedulability test for EDF is shown below, where C_i is the worst-case execution time for task _i and T_i is the worst-case period of task _i having a deadline of 1 period later. EDF is also an optimal scheduling algorithm, but it can ensure deadlines are met for CPU utilization all the way up to 100%. This means that EDF can guarantee deadlines at higher loading than RM scheduling.
 
-![EDFS](https://drive.google.com/drive/u/1/folders/1GIQCrMGV3gAdEatGiWabPphypYxcd8et)
+![EDFS](https://github.com/suddenperpetuity/wiki_article/blob/main/wiki_pic2.png)
 
 ## Conclusion
 
