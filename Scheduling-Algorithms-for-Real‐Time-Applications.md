@@ -29,3 +29,15 @@ The Earliest Deadline First scheduling algorithm is a dynamic priority schedulin
 ## Conclusion
 
 Real-time scheduling allows computers to be used in situations that a missed deadline can mean system failure or worse. A plethora of metrics and algorithms provides system designers with many ways to tailor-fit their software to its application.
+
+## Sources
+
+https://en.wikipedia.org/wiki/Earliest_deadline_first_scheduling#:~:text=Earliest%20deadline%20first%20(EDF)%20or,process%20closest%20to%20its%20deadline.
+
+https://en.wikipedia.org/wiki/Rate-monotonic_scheduling
+
+https://www.cis.upenn.edu/~lee/06cse480/lec-real-time-scheduling.pdf
+
+https://web.cs.ucla.edu/classes/fall1c/cs111/readings/realtime.html
+
+https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched.pdf
