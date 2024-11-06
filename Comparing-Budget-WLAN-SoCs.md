@@ -48,13 +48,13 @@ Notable Features
 
 The ESP32 offers a faster version of the ESP8226 with more GPIO pins as well as Bluetooth support in case that is needed for your project. Furthermore, the on board USB makes flashing and programming significantly easier than the 8226 model. The ESP32-S3 offers a slightly more expensive but still budget friendly option for those needing slightly more power than the ESP-01. Great for those looking for a good compromise between cost and power without needing access to the 5GHz band.
 
-##Other ESP modules
+## Other ESP modules
 
 The ESP family is large and the common factor is their great library support and relatively cheap cost and wide-availability. The Espressif website offers a great way to efficiently compare models to find one that bests suits your needs.
 
 Looking towards the future the ESP32-C5, not yet widely available as of 2024, offers 5GHz support as well as support for other wireless communication channels like Zigbee and depending on the cost could become the most versatile option for home projects.  
 
-#Raspberry Pi Pico W
+# Raspberry Pi Pico W
 
 ![](https://cdn-shop.adafruit.com/970x728/5526-01.jpg)
 
@@ -74,11 +74,11 @@ While not the first thing that comes to mind when thinking about WLAN SoCs the R
 
 Overall, the Pi Pico W is the easiest to access for a home project. This is a result of the ease of flashing, as simple as drag and dropping the desired software in a file explorer, the language support for Micropython and C and the wide range of library support in each language, as well as access to great community tools like Thonny, the Pi Pico W offers the best user experience despite not having the most impressive processing power or feature set. The Pico W arguably offers the easiest to use and most flexible solution for IoT on this list while lacking in price to performance.  
 
-#Accessing the 5GHz band
+# Accessing the 5GHz band
 
 The most glaring flaw with the previous SoCs is their inability to interact with the 5GHz band, with many home networks 2.4GHz band being overly congested it can be desirable to have access to 5GHz in your project.
 
-##Realtek RTL8720DN
+## Realtek RTL8720DN
 
 ![](https://cdn3.botland.store/77410-home_default/realtek-rtl8720dn-dual-band-communication-module-wifi-24ghz5ghz-and-bluetooth-50.jpg)
 
@@ -99,7 +99,7 @@ Realtek WLAN SoCs in general offer a slightly less user-friendly but more cost e
 The RTL8720DN is considerably less popular amongst hobbyists than the previous SoCs however, it still has a decent amount of community support which can help bootstrap a project along with Arduino IDE support from Realtek for other devices which still works with the RTL8720DN with some community patches, however even with this workaround the library support is lacking compared to the ESP and RPi devices. Overall, this SoC offers a cost-effective way to access the 5GHz band if required for your project, at the cost of community support. 
 
 
-#Conclusion
+# Conclusion
 
 Depending on your needs, the SoCs listed above could offer an adequate solution. For those looking for great Arduino C library support and a wide list of options for many use cases, consider looking at the offerings from Espressif. If great Micropython support, easy flashing, and plentiful and easy to use GPIO is important consider the Pi Pico W. If you are okay with less library support but need to access to the 5GHz band is needed consider using the Realtek RTL8720DN. Importantly, this article didn't consider the power consumption or the data rate/stability of the WiFi module which may influence one's decision. Overall, WLAN SoCs are a great way to simplify your IoT projects but the exact model that best fits a project is difficult to choose, fortunately the low cost of the SoCs offer an inexpensive way to experiment. 
 
