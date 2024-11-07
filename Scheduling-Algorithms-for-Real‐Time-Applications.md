@@ -10,7 +10,7 @@ A real time operating system is one in which both the timing and functionality a
 
 Real-time operating systems are further classified into hard real-time and soft real-time systems. Hard real-time systems are characterized by stringent requirements for tasks to be executed at precise intervals or within a defined response time where even a slight deviation can cause the system to fail. This may include systems such as the ones controlling self-driving cars or nuclear reactors. On the other hand, soft real-time systems aim for excellent response time where the only consequence of a missed deadline is reduced performance. Soft real-time systems are much more common, as even streaming music or video is considered a soft real-time application.
 
-## Scheduling Algorithm Metrics:
+## Scheduling Algorithm Metrics
 
 Scheduling algorithms are typically compared on the basis of a select few metrics, allowing the system architect to consider tradeoffs for the intended application. Useful metrics that apply to most scheduling algorithms include turnaround time, response time, and fairness. Turnaround time is the period between a task’s arrival and its completion. Response time is the period between a task’s arrival and the first time it is scheduled. Fairness is the equitable distribution of execution time among tasks. Real-time systems require the added complexity of the metrics timeliness and predictability. Timeliness accounts for how closely the system meets its timing requirements, while predictability measures the deviation in timeliness.	
 
