@@ -1,12 +1,12 @@
 # Introduction
-In order to treat breast cancer, diagnosis of the cancer itself is first necessary. However, diagnostic biopsy relies on accuracy and classification. The goal is to improve procedural accuracy of diagnostic biopsy and surgical margin assessment. Missed diagnoses by false-negative biopsies range from 4.3% to 17.9%. The need for repeat biopsies occurs in 4% to 32% of patients. For breast conservative therapy, the need for a secondary surgical procedure is over 10% [1]. 
-In order to increase sensitivity-specificity to discriminate between malignant and non-malignant tissue, breast tissue was analyzed using diffuse optical spectroscopy from a 500 to 1600 nm wavelength range to estimate physiological, morphological, and optical parameters of it. The diffuse reflectance spectroscopy measurements and optical spectroscopy measured spectra from 102 ex vivo samples across the five tissue types of adipose, glandular, invasive carcinoma (IC), fibroadenoma (FA), and ductal carcinoma in situ (DCIS). The extracted parameters were blood, water, lipid, collagen volume fractions, β-carotene concentration.
-Optical spectroscopy uses light to determine and acquire the physical, chemical or structural properties of materials. It allows acquisition of information about a sample’s structure, organization, biochemistry, and physiology [2]. Diffuse optical spectroscopy examines the relationship between light and matter through concentration levels of tissues, oxygen levels, and more. It provides pathophysiological changes non-invasively while also being suitable for deep tissue measurement and portable [3]. 
+To treat breast cancer, diagnosis is necessary. However, diagnostic biopsy relies on accuracy and classification. The goal is to improve procedural accuracy of diagnostic biopsy and surgical margin assessment. Missed diagnoses by false-negative biopsies range from 4.3% to 17.9%. The need for repeat biopsies occurs in 4% to 32% of patients. For breast conservative therapy, the need for a secondary surgical procedure is over 10% [1]. 
+In order to increase sensitivity-specificity to discriminate between malignant and non-malignant tissue, breast tissue was analyzed using diffuse optical spectroscopy from a 500 to 1600 nm wavelength range to estimate its physiological, morphological, and optical parameters. The diffuse reflectance spectroscopy measurements and optical spectroscopy measured spectra from 102 ex vivo samples across the five tissue types of adipose, glandular, invasive carcinoma (IC), fibroadenoma (FA), and ductal carcinoma in situ (DCIS). The extracted parameters were blood, water, lipid, collagen volume fractions, β-carotene concentration.
+Optical spectroscopy uses light to determine and acquire the physical, chemical or structural properties of materials. It allows acquisition of information about a sample’s structure, organization, biochemistry, and physiology [2]. Diffuse optical spectroscopy examines the relationship between light and matter through concentration levels of tissues, and oxygen levels. It provides pathophysiological changes non-invasively while also being suitable for deep tissue measurement and portable [3]. 
 
 # Material and Methods
 Breast tissue samples were collected from mastectomies and lumpectomies. Mastectomy is the removal of the breast. Mastectomy sample thickness ranged from 0.5 to 1 cm. Lumpectomy is the removal of  a portion or “lump” of the breast. It is also known as breast conservative surgery. Lumpectomy or fibroadenoma (benign tumors) sample thickness were several mm in diameter. Table 1 summarizes the breakdown of breast tissue samples including number of samples and spectra. 
 
-> <img src="https://github.com/user-attachments/assets/c3819f40-f263-4e4d-af22-e1b0660506d1" width="720"> 
+> <img src="https://github.com/user-attachments/assets/c3819f40-f263-4e4d-af22-e1b0660506d1" width="360"> 
 > 
 > Table 1. Histological description of breast tissue types and the corresponding amount of samples and spectra that were measured.
 
@@ -32,7 +32,7 @@ where Hb denotes the deoxygenated-hemoglobin, HbO2 the oxygenated-hemoglobin, v 
 
 where R is the average vessel radius. The absorption coefficient due to non-blood derived chromophores is
 
-<img src="https://github.com/user-attachments/assets/a40cfe58-23ea-42ca-908f-e28a46d39ec3" height="80"> 
+<img src="https://github.com/user-attachments/assets/a40cfe58-23ea-42ca-908f-e28a46d39ec3"> 
 
 where  denotes the water and lipid volume fraction, f the fraction within volume or tissue, and cc the molar concentration of -carotene. Using these equations, the absorption coefficients can be seen in Figure 2. 
 
@@ -49,7 +49,7 @@ The CART or Classification and Regression Trees algorithm was used to classify b
 
 A confusion matrix shows diagnostic performance by comparing with the pathological diagnosis being the reference standard. It utilizes machine learning to create a prediction summary. The confusion matrix for the study is seen in Table 2. 
 
-> <img src="https://github.com/user-attachments/assets/91099d2f-893d-49e3-867d-5d5cc9831e64" width="720"> 
+> <img src="https://github.com/user-attachments/assets/91099d2f-893d-49e3-867d-5d5cc9831e64" width="360"> 
 >
 > Table 2. Confusion matrix displaying classification of breast tissues using the CART algorithm for classification.
 
