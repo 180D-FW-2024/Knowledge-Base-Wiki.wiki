@@ -56,7 +56,13 @@ Bagging, also known as bootstrap aggregating, works by deriving multiple models 
 
 A base model is created on each of the derived subsets, as shown in Figure #. These models run in parallel and are independent of each other, maximizing a generalized result. Bagging allows a fair idea of the distribution of the dataset, since the models essentially "vote" upon their separate classifications to result in the best prediction. 
 
-Boosting, on the other hand, is a sequential process
+Boosting, on the other hand, is a sequential process, where each subsequent model improves upon the previous model. Random samples are fit into the early models and then analyzed for errors. 
+
+![image](https://github.com/user-attachments/assets/4df955ca-01d8-49e7-9778-f764f1066ee3)
+> *Figure #: Diagram of the Boosting Process*
+
+When the same data is misclassified by the model,
+
 ### Data Augmentation
 # Comparing and Pitfalls of Each
 # Sources
