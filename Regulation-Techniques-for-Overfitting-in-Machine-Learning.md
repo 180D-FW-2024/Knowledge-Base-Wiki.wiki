@@ -18,6 +18,16 @@ Training and validation error decreases as long as the model is generalizing the
 Implementing an early stopping layer to model training not only prevents overfitting, but also reduces training time with minimal data loss, thus rendering the model capable of being trained on a CPU in less time. 
 
 ### Pruning
+Pruning is also known as feature selection. As the name implies, certain parameters that have the most impact on the predictions of a model are prioritized, efficiently eliminating irrelevant information and establishing a dominant trend in the data. 
+
+![image](https://github.com/user-attachments/assets/221f6b8b-ddf7-44e1-962b-93e0e990e31d)
+> *Figure 2: Before and After Pruning of a Neural Network*
+
+Figure 2 shows how pruning reduces the size of decision trees by removing any non-critical or redundant features, reducing the complexity of the final classifier and subsequently improving the predictive accuracy of a learning model. This figure combines the two different pruning methods in dealing with this noise: Unstructured pruning and structured pruning.  
+
+![image](https://github.com/user-attachments/assets/5765a0f1-320e-4a4d-a0b1-430cc3111755)
+> *Figure 3: Comparison Between Unstructured and Structured Pruning*
+
 ### Regularization 
 ### Ensembling
 ### Data Augmentation
