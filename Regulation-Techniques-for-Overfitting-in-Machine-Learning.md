@@ -8,12 +8,15 @@ A sample dataset is used to train the algorithm when building machine learning m
 # Key Techniques for Regulating Overfitting
 Preventing overfitting relies heavily on data science strategies. 
 ### Early Stopping
-Early stopping is a regulation strategy where training is stopped before it begins to learn the noise of the dataset. This effectively avoids the "learning speed slow-down" phenomenon, an issue where an algorithm's accuracy stops improving or even begins to decline after a period of time due to this noise-learning. In machine learning, epoch is a single complete pass of a training dataset through the algorithm. This can be used as a means of measure, as it is in Figure 1.
+Early stopping is a regulation strategy where training is stopped before it begins to learn the noise of the dataset. This effectively avoids the "learning speed slow-down" phenomenon, an issue where an algorithm's accuracy stops improving or even begins to decline after a period of time due to this noise-learning. In machine learning, epoch is a single complete pass of a training dataset through the algorithm. This can be used as a means of measure, as it is in Figure 1. The model learns the data and updates accordingly after each epoch.
 
 ![image](https://github.com/user-attachments/assets/3ee7eb6d-1070-4fd2-b694-69064201239b)
 > *Figure 1: Validation Error vs. Training Error*
 
-Figure 1 observes the differing behaviors of the validation and training error of a learning model: Training error steadily decreases, but validation error begins to increase. The key takeaway from this graph is defining the point in epochs where this pattern is observed in order to determine the most optimal point to halt training. 
+Training and validation error decreases as long as the model is generalizing the input dataset. However, Figure 1 observes the differing behaviors of the validation and training error after some iterations: The training error continues to steadily decrease, but validation error begins to increase. The key takeaway from this graph is defining the point in epochs where this pattern is observed in order to determine the most optimal point to halt training. The model at this stage has low variance and generalizes the data well. Underfitting, due to halting the training process too soon, is a potential risk when implementing this regulation technique.
+
+Implementing an early stopping layer to model training not only prevents overfitting, but also reduces training time with minimal data loss, thus rendering the model capable of being trained on a CPU in less time. 
+
 ### Pruning
 ### Regularization 
 ### Ensembling
