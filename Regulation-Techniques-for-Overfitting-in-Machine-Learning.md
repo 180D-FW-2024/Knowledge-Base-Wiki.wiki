@@ -34,6 +34,8 @@ Choosing which method is most optimal depends on the type of neural network the 
 
 ### Regularization 
 Most models have numerous features that contributes to its complexity. Pruning, as mentioned previously, is an effective way of reducing the number of features. However, if deciding what inputs during the feature selection process should be eliminated is unclear, regularization methods may be more effective. 
++}
+*
 
 Regularization applies a "penalty" value to features with minimal impact on the model rather than removing them. There are different regularization methods as well:
 
@@ -45,6 +47,16 @@ Lasso stands for Least Absolute Shrinkage and Selection Operator. Lasso Regressi
 
 
 ### Ensembling
+Ensembling is the method of combining multiple, weaker learning models to aggregate their predictions, promptly identifying the most popular result. There are two well-known ensemble methods: Bagging and boosting. 
+
+Bagging, also known as bootstrap aggregating, works by deriving multiple models from the original dataset and later combining their predictions to determine the final, singular prediction. 
+
+![image](https://github.com/user-attachments/assets/a5615fc2-dedf-46af-97c8-74e4c815beb4)
+> *Figure #: Diagram of the Bagging Process*
+
+A base model is created on each of the derived subsets, as shown in Figure #. These models run in parallel and are independent of each other, maximizing a generalized result. Bagging allows a fair idea of the distribution of the dataset, since the models essentially "vote" upon their separate classifications to result in the best prediction. 
+
+Boosting, on the other hand, is a sequential process
 ### Data Augmentation
-# Common Pitfalls
+# Comparing and Pitfalls of Each
 # Sources
