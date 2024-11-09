@@ -8,9 +8,9 @@ This is very important for real world situations such as cameras that only captu
 
 To fully understand signal processing, it is a way of grabbing an input signal of information and using transformative methods on it to receive a desired output signal. One key process in computational imaging is called convolution where we take a function and then convolve with another function to spread it out. For example, convolution is like taking a drop of ink in water and dispersing its characters to the initial function which is the water.
 
-![image](https://github.com/user-attachments/assets/93859fe7-f05a-4b7f-9c12-2fb36050ebb1)
 
-The convolution equation that is held is 
+The convolution equation that is held is the following where a function f is shifted by a function g where their overlapping values are multiplied and the results are summed over a period of time. This is essential for filtering and signal analysis especially in image processing.
+
 ![image](https://github.com/user-attachments/assets/740c610b-0ea6-429c-a417-509c60c1e1a6)
 
 
