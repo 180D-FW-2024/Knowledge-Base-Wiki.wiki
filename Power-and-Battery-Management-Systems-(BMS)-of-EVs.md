@@ -15,10 +15,15 @@ The illustration below shows how electric energy is utilized throughout the EV.
 
 
 # Current Challenges of Power Management for EVs & Future of Automotive BMS 
+Over the last decade, electric vehicles have advanced significantly. Still, challenges remain and some main concerns for current electric vehicles include slow charging, quick battery usage, and short battery life. The energy density of current lithium-ion batteries is still limited, resulting in a shorter driving range compared to traditional gasoline vehicles. This is one of the most important concerns for fully electric vehicles, and often leads drivers into range anxiety, where they are concerned about running out of battery charge before reaching their destination. 
+The push for faster charging options (e.g., chargers delivering 150 kW or more) creates significant stress on the battery and can lead to uneven cell charging, overheating, and increased wear. Additionally, simultaneous fast charging of multiple EVs in one location can strain local power grids. 
 
-
+Some methods to improve the Automotive BMS is to further improve the accuracy of SOC estimation, and the influence of temperature
+and SOH on SOC estimation must be considered. To acheive this, there has to be further development for more accurate and adaptive algorithms for estimating State of Charge (SOC), State of Health (SOH), and State of Power (SOP). Another method to optimize automotive BMS would be to incorporate artificial intelligence (AI) and machine learning algorithms for predictive maintenance and performance optimization. The advancement of Battery Management Systems (BMS) has become a widely discussed and rapidly growing area of focus all around the world. There is a significant increase in demand for electric vehicles, leading to a greater push for better battery performance, safety, and longevity.
 # References
 
 https://batteryuniversity.com/article/bu-908-battery-management-system-bms
 https://www.ultralibrarian.com/2023/07/18/battery-management-system-for-electric-vehicles-ev-ulc
 https://www.powerelectronicsnews.com/the-challenges-of-power-for-the-electrification-of-vehicles/
+https://mdpi-res.com/bookfiles/book/3061/Battery_Management_System_for_Future_Electric_Vehicles.pdf?v=1731117725
+https://www.monolithicpower.com/en/learning/mpscholar/battery-management-systems/bms-communication-interface/integration-of-bms-communication?srsltid=AfmBOopzWnV9uAl1gPNA6L_p4VPLaNozMGvci_xVBSjagnIqO-bCw75p
