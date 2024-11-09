@@ -10,4 +10,8 @@ To fully understand signal processing, it is a way of grabbing an input signal o
 
 ![image](https://github.com/user-attachments/assets/93859fe7-f05a-4b7f-9c12-2fb36050ebb1)
 
+The convolution equation that is held is 
+![image](https://github.com/user-attachments/assets/740c610b-0ea6-429c-a417-509c60c1e1a6)
+
+
 
