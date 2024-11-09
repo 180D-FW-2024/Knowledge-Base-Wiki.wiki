@@ -13,5 +13,11 @@ The convolution equation that is held is the following where a function f is shi
 
 ![image](https://github.com/user-attachments/assets/740c610b-0ea6-429c-a417-509c60c1e1a6)
 
+This is extremely powerful if we use deconvolution to grab a blurry input image and perform a deconvolution operation to minimize the blur in pixels. Here is one example where signal processing is used to perform such an operation on the image. In the example below, this is a an image with blurred features and it is essentially through a de-convolved process to grab specific features albeit not being complete.
+
+![](https://imagej.net/media/imaging/deconvoluted-data.png)
+
+
+
 
 
