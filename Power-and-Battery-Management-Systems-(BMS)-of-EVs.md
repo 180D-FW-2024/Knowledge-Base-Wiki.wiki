@@ -1,6 +1,6 @@
 # Introduction
 
-An Automotive Battery Management System (BMS) is the central control system that monitors and manages the battery packs in electric and hybrid vehicles. BMS in general are electronic control circuits that monitor and regulate the charging and discharge of batteries.It is in charge of tracking vital data like voltage, temperature, and current. The BMS uses this information to estimate key metrics like the State of Charge (SOC) and the State of Health (SOH) of the battery. The BMS is also in charge of controlling the Power Distribution Network (PDN). 
+An Automotive Battery Management System (BMS) is the central control system that monitors and manages the battery packs in electric and hybrid vehicles. BMS in general are electronic control circuits that monitor and regulate the charging and discharge of batteries.Its function is to track vital data like voltage, temperature, and current. The BMS uses this information to estimate key metrics like the State of Charge (SOC) and the State of Health (SOH) of the battery. The BMS is also in charge of controlling the Power Distribution Network (PDN). 
 A Battery Management System (BMS) is a crucial component for ensuring the safety, efficiency, and longevity of electric vehicle (EV) batteries. Its main purposes include battery protection, monitoring, and optimization.
 
 
