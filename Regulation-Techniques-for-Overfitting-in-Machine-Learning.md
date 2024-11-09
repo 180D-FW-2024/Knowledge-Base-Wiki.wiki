@@ -34,17 +34,19 @@ Choosing which method is most optimal depends on the type of neural network the 
 
 ## Regularization 
 Most models have numerous features that contributes to its complexity. Pruning, as mentioned previously, is an effective way of reducing the number of features. However, if deciding what inputs during the feature selection process should be eliminated is unclear, regularization methods may be more effective. 
-+}
-*
 
-Regularization applies a "penalty" value to features with minimal impact on the model rather than removing them. There are different regularization methods as well:
+Regularization applies a "penalty" value to features with minimal impact on the model rather than directly removing them. There are different regularization methods as well:
 
-1. Lasso Regularization - L1 Regularization
+1. Lasso Regression - L1 Regularization: Lasso stands for Least Absolute Shrinkage and Selection Operator. Lasso Regression adds a penalty to the loss function based on the coefficients. This penalty term is the absolute value of the sum of coefficients, controlled by a tuning parameter. Hence, the weights can be penalized to equal zero, resulting in feature selection that automatically identifies and discards irrelevant or redundant variables. Such removeable features are called multicollinearity, where more than two independent variables are correlated. This creates difficulty in determining any one variable's individual impact on the output, preventing models from isolating predictors. 
 
-![image](https://github.com/user-attachments/assets/7b2256a2-d0b1-45b1-a2a5-de6a588e0a29)
+2. Ridge Regression - L2 Regularization: Ridge regression is similar to Lasso in that it penalizes high-value coefficients in the loss function. However, getting to the penalty term differs. In ridge regression, the penalty term is the squared sum of the coefficients, rather than its absolute values. Hence, it follows that ridge regression does not enable feature selection, since it only shrinks the weights of certain features towards zero but never to zero.
 
-Lasso stands for Least Absolute Shrinkage and Selection Operator. Lasso Regression adds a penalty to the loss function based on the coefficients. The L1 term is defined as the sum of the absolute values of the coefficients multiplied by a tuning parameter. Hence, the weights can be penalized to equal zero, resulting in feature selection that automatically identifies and discards irrelevant or redundant variables. 
+3. Elastic Net Regularization: A combination of the L1 and L2 penalty terms, Elastic net regularization inserts both types of regression into the loss function, effectively enabling feature selection while addressing the multicollinearity features of the model. 
 
+![image](https://github.com/user-attachments/assets/efc94a52-24e4-499a-bce0-2ee4abcf2578)
+> *Figure 4: Elastic Net Equation*
+
+The blue highlights the L1 norm penalty equation and the red highlights the L2 norm penalty equation in Figure 4. Due to the feature selection enacted by Lasso Regression, the L1 penalty generates a sparse model. Combining it with Ridge Regression removes the limitation on the number of selected variables that comes with pruning, stabilizing the L1 regularization path. Since Ridge Regression addresses multicollinearity features and does not get rid of them, it encourages clustering, the grouping of data points. This aids in machine learning since classification is the labeling of these groups.
 
 ## Ensembling
 Ensembling is the method of combining multiple, weaker learning models to aggregate their predictions, promptly identifying the most popular result. There are two well-known ensemble methods: Bagging and boosting. 
@@ -52,24 +54,24 @@ Ensembling is the method of combining multiple, weaker learning models to aggreg
 Bagging, also known as bootstrap aggregating, works by deriving multiple models from the original dataset and later combining their predictions to determine the final, singular prediction. 
 
 ![image](https://github.com/user-attachments/assets/a5615fc2-dedf-46af-97c8-74e4c815beb4)
-> *Figure #: Diagram of the Bagging Process*
+> *Figure 5: Diagram of the Bagging Process*
 
-A base model is created on each of the derived subsets, as shown in Figure #. These models run in parallel and are independent of each other, maximizing a generalized result. Bagging allows a fair idea of the distribution of the dataset, since the models essentially "vote" upon their separate classifications to result in the best prediction. 
+A base model is created on each of the derived subsets, as shown in Figure 5. These models run in parallel and are independent of each other, maximizing a generalized result. Bagging allows a fair idea of the distribution of the dataset, since the models essentially "vote" upon their separate classifications to result in the best prediction. 
 
 Boosting, on the other hand, is a sequential process, where each subsequent model improves upon the previous model. Random samples are fit into the early models and then analyzed for errors. 
 
 ![image](https://github.com/user-attachments/assets/4df955ca-01d8-49e7-9778-f764f1066ee3)
-> *Figure #: Diagram of the Boosting Process*                        
+> *Figure 6: Diagram of the Boosting Process*                        
 
-When an input is misclassified by the model, that data's weight is increased so that the next model can more likely correctly classify it. Figure # shows how the base model makes a prediction on the original data points, which have equal weights. Another model is created based on the dataset with the increased weights of the previously incorrectly predicted observations. In the diagram, the proceeding data now has points that are more/less important when beginning the next model's classifications. A series of constantly updated models results in a singular learning model that makes the final prediction on the whole dataset. This model is called the strong learner and is the weighted mean of all the models before it (known as weak learners). 
+When an input is misclassified by the model, that data's weight is increased so that the next model can more likely correctly classify it. Figure 6 shows how the base model makes a prediction on the original data points, which have equal weights. Another model is created based on the dataset with the increased weights of the previously incorrectly predicted observations. In the diagram, the proceeding data now has points that are more/less important when beginning the next model's classifications. A series of constantly updated models results in a singular learning model that makes the final prediction on the whole dataset. This model is called the strong learner and is the weighted mean of all the models before it (known as weak learners). 
 
 ## Data Augmentation
 All the regulation techniques so far emphasizes the importance of injecting clean training data. However, data augmentation, done sparingly, takes on the opposite approach to make a model more stable. 
 
 ![image](https://github.com/user-attachments/assets/308088ce-b313-40c9-a496-94ca8e2abc32)
-> *Figure #: Example of Visual Data Augmentation*
+> *Figure 7: Example of Visual Data Augmentation*
 
-Figure # shows that data augmentation involves exposing machine learning models to a wider range of input patterns to increase the diversity of the dataset. Various transformations to images, such as the cat shown above, include rotation, zooming, cropping, blurriness (noise injection), and more. This enhances the model's ability to perform successful classification under varying, non-ideal conditions. 
+Figure 7 shows that data augmentation involves exposing machine learning models to a wider range of input patterns to increase the diversity of the dataset. Various transformations to images, such as the cat shown above, include rotation, zooming, cropping, blurriness (noise injection), and more. This enhances the model's ability to perform successful classification under varying, non-ideal conditions. 
 
 # Underfitting: The Common Con of Regulation Techniques
 The flip side of using the techniques listed above is that, if done incorrectly, can lead to the opposite issue of underfitting, another undesirable behavior of machine learning models where it has not sufficiently captured the relationship between the input and output data to make accurate predictions. 
@@ -79,6 +81,7 @@ Looking back at Figure 1, if early stopping occurs at any point before the valid
 ### Pruning
 Similarly, pruning the dataset too aggressively can lead to a model that is missing important features in the data, hurting performance. When key connections, nodes, or layers are pruned away, the model is rendered unable to capture significant patterns in the dataset. Optimal pruning requires careful consideration of including enough parameters to learn the training data's distribution. 
 ### Regularization
+Penalizing large weights and deactivating features as a result can result in a model that struggles to learn meaningful patterns if regularization is too aggressive. Too strong of a penalty on certain weights and a very high feature dropout rate would cause restrictions that lead to underfitting.
 ### Ensembling
 For both ensembling methods, the combination of multiple models is what reduces variance and improves generalization. However, if the individual models in the ensemble lack a learned pattern due to the misuse of the other regulation techniques, then the ensemble will lack complexity. On the flip side, if the models are overly diversified with little to no overlap in their understanding of the training data, the ensemble will make inaccurate predictions.
 ### Data Augmentation
