@@ -49,4 +49,12 @@ Continuing on corner detection which is fundamental in CV applications, the equa
 In summary, Computer Vision is a dynamic and rapidly evolving field to this day that bridges mathematics principles and signal processing methods with modern techniques such as Machine Learning to be able to extract features. Leveraging concepts such as convolution, matrix transformations, gradients from calculus, can help enhance image quality, edge detection and identifying corners in images. Techniques such as Sobel filters and Harris Corner Detection blend several mathematical tools to allow for precise object recognition and scene reconstruction. As computational power and more clever methods are discovered, the potential for Computer Vision is vast and evolving.
 
 
+## Works Cited 
+
+https://docs.opencv.org/4.x/dc/d0d/tutorial_py_features_harris.html
+
+https://imagej.net/imaging/deconvolution
+
+https://distill.pub/2016/deconv-checkerboard/
+
 
