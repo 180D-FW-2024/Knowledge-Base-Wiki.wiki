@@ -20,7 +20,10 @@ The push for faster charging options (e.g., chargers delivering 150 kW or more) 
 
 Some methods to improve the Automotive BMS is to further improve the accuracy of SOC estimation, and the influence of temperature
 and SOH on SOC estimation must be considered. To acheive this, there has to be further development for more accurate and adaptive algorithms for estimating State of Charge (SOC), State of Health (SOH), and State of Power (SOP). Another method to optimize automotive BMS would be to incorporate artificial intelligence (AI) and machine learning algorithms for predictive maintenance and performance optimization. The advancement of Battery Management Systems (BMS) has become a widely discussed and rapidly growing area of focus all around the world. There is a significant increase in demand for electric vehicles, leading to a greater push for better battery performance, safety, and longevity.
+![image](https://github.com/user-attachments/assets/741a8ad6-ddf0-4baf-ac75-a5c523545901)
 # References
+
+
 
 https://batteryuniversity.com/article/bu-908-battery-management-system-bms
 https://www.ultralibrarian.com/2023/07/18/battery-management-system-for-electric-vehicles-ev-ulc
