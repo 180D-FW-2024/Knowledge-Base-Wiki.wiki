@@ -2,7 +2,7 @@
 
 Large Language Models (LLMs) are a form of deep learning models that are trained on vast amounts of data, allowing them to generate and understand natural language. By training on large text datasets, these models are able to learn the linguistic structure, patterns, contexts, and nuances of human language. As deep learning has evolved, the capabilities of LLMs have progressed with the introduction of neural networks and transformers, allowing LLMs to process language more effectively, with greater parameters. LLMs are a breakthrough in natural language processing (NLP), poised to transform a wide range of applications.
 
-## How LLMs Work
+# How LLMs Work
 Using current technologies, LLMs rely on transformers and an extensive training process. There are five main components that compose a large language model: embedding, tokenization, attention, pre-training, and transfer learning.
 
 ### Embedding
