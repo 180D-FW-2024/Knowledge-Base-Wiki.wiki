@@ -51,8 +51,6 @@ IPFS addresses the availability issue of BitTorrent by storing copies of each fi
 IPFS is still a newer technology that has smaller support and less development than BitTorrent. There are still major tradeoffs with having this more secure protocol. BitTorrent is easily accessible and has multiple clients (uTorrent, qBitTorrent, Deluge, etc.) for any average consumer to pick up and use. 
 
 # References
-https://www.researchgate.net/publication/220080811_An_FPGA-based_system_for_tracking_digital_information_transmitted_via_Peer-to-Peer_protocols
-
 https://www.researchgate.net/publication/261495357_Improvements_on_the_security_of_P2P_file-sharing_system_based_on_JXTA
 
 https://www.researchgate.net/publication/2473566_Incentives_build_robustness_in_BitTorrent
