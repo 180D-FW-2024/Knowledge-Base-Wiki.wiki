@@ -5,7 +5,7 @@ QUIC is a transport layer protocol designed to address several major issues with
 ## Background
 Communication over the internet is administered by many different protocols operating at different levels of hierarchy. For example, when a user would like to send a message over the internet, the related data must first be formatted properly in the application layer (eg. HTTP). Then, the data is split up into smaller components called packets and handled properly for transit over the internet by the transport layer. These packets are transmitted over the network layer (ie. IP) before lower-level protocols handle the actual sending and receiving of individual bits.
 
-
+![](https://miro.medium.com/v2/resize:fit:1100/format:webp/1*uk5OZPL7gtUwqRLwaoGyFw.png)
 Fig 1. Comparison of various protocol stacks for network communication.
 
 Transmission Control Protocol (TCP) has primarily been the preferred choice of protocol for handling data in the transport layer for several decades due to its reliability. TCP accomplishes this by first establishing a secure connection between two end users using Transport Layer Security (TLS). After a secure link is established and packets of data are sent back and forth, TCP is also responsible for checking if any packets were lost in transit and assembling the data back into original order. TCP stands in contrast to User Datagram Protocol (UDP), which attempts to send data without establishing a connection between two users first, and is thus known to be very unreliable. However, UDP has seen some practical use in cases where speed is a higher priority over reliability or in cases where reliability is implemented at a higher level.
@@ -21,8 +21,8 @@ In addition, QUIC handles loss detection by placing any lost packets on future o
 
 Additionally, QUIC improves on congestion control, which is how networks manage the flow of data to prevent overloads. While TCP uses older methods to handle congestion, QUIC uses more advanced algorithms that can adapt more quickly to changes in network conditions. This means it can optimize data flow in real time, reducing the risk of bottlenecks and keeping connections stable even on crowded networks. However, as many devices have not adapted to QUIC yet due to the uncertainty and hassle of adopting newer technologies in pre-existing systems, QUIC generally supports backwards compatibility whenever older packets or users are detected.
 
+![](https://www.potaroo.net/ispcol/2022-11/quicvtcp-fig2.png)
 Fig 2. Comparison of initial connection handshakes required for TCP and QUIC.
-
 
 ## Data Delivery with QUIC
 When two devices first communicate using QUIC, they establish a connection using unique Connection IDs. These IDs are independent from IP addresses and port numbers, and help both sides keep track of the session even if the network connection changes, such as when switching between Wi-Fi and mobile data. This makes QUIC more resilient to disruptions, allowing data transfer to continue seamlessly without needing to re-establish the connection.
