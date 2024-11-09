@@ -99,7 +99,9 @@ Overfitting is a common, undesirable behavior in training machine learning model
 
 [4] Jain, R. (2020) Why ‘early-stopping’ works as regularization?, Medium. Available at: https://medium.com/@rahuljain13101999/why-early-stopping-works-as-regularization-b9f0a6c2772 (Accessed: 08 November 2024). 
 
-[5] Novita.ai (2024) Understanding the difference: Structured vs unstructured neural pruning, APIs, Serverless and GPU Instance In One AI Cloud - Novita AI. Available at: https://blogs.novita.ai/understanding-the-difference-structured-vs-unstructured-neural-pruning/ (Accessed: 08 November 2024). 
+[5] Dai, Yunwei, et al. “A Pruning Extreme Learning Machine with L2,1/2 Regularization for Multi-Dimensional Output Problems.” International Journal of Machine Learning and Cybernetics, vol. 15, no. 2, 2024, pp. 621–36, https://doi.org/10.1007/s13042-023-01929-z.
 
-[6] prashant111 (2020) Bagging vs boosting, Kaggle. Available at: https://www.kaggle.com/code/prashant111/bagging-vs-boosting (Accessed: 08 November 2024). 
+[6] Fujino, Yuri, et al. “Applying ‘Lasso’ Regression to Predict Future Visual Field Progression in Glaucoma Patients.” Investigative Opthalmology & Visual Science, vol. 56, no. 4, 2015, pp. 2334--2339, https://doi.org/10.1167/iovs.15-16445.
+
+[7] Lomte, Santosh S., et al. “Classifier Ensembling: Dataset Learning Using Bagging and Boosting.” Computing and Network Sustainability, vol. 75, Springer Singapore Pte. Limited, 2019, pp. 83–93, https://doi.org/10.1007/978-981-13-7150-9_9.
 
