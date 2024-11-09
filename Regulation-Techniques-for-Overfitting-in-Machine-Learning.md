@@ -7,17 +7,17 @@ A sample dataset is used to train the algorithm when building machine learning m
 
 # Key Techniques for Regulating Overfitting
 Preventing overfitting relies heavily on data science strategies. 
-### Early Stopping
+## Early Stopping
 Early stopping is a regulation strategy where training is stopped before it begins to learn the noise of the dataset. This effectively avoids the "learning speed slow-down" phenomenon, an issue where an algorithm's accuracy stops improving or even begins to decline after a period of time due to this noise-learning. In machine learning, epoch is a single complete pass of a training dataset through the algorithm. This can be used as a means of measure, as it is in Figure 1. The model learns the data and updates accordingly after each epoch.
 
 ![image](https://github.com/user-attachments/assets/3ee7eb6d-1070-4fd2-b694-69064201239b)
 > *Figure 1: Validation Error vs. Training Error*
 
-Training and validation error decreases as long as the model is generalizing the input dataset. However, Figure 1 observes the differing behaviors of the validation and training error after some iterations: The training error continues to steadily decrease, but validation error begins to increase.  The key takeaway from this graph is defining the point in epochs where this pattern is observed in order to determine the most optimal point to halt training. The model at this stage has low variance and generalizes the data well. Underfitting, due to halting the training process too soon, is a potential risk when implementing this regulation technique.
+Training and validation error decreases as long as the model is generalizing the input dataset. However, Figure 1 observes the differing behaviors of the validation and training error after some iterations: The training error continues to steadily decrease, but validation error begins to increase.  The key takeaway from this graph is defining the point in epochs where this pattern is observed in order to determine the most optimal point to halt training. The model at this stage has low variance and generalizes the data well. 
 
 Implementing an early stopping layer to model training not only prevents overfitting, but also reduces training time with minimal data loss, thus rendering the model capable of being trained on a CPU in less time. 
 
-### Pruning
+## Pruning
 Pruning is also known as feature selection. As the name implies, certain parameters that have the most impact on the predictions of a model are prioritized, efficiently eliminating irrelevant information and establishing a dominant trend in the data. 
 
 ![image](https://github.com/user-attachments/assets/221f6b8b-ddf7-44e1-962b-93e0e990e31d)
@@ -32,7 +32,7 @@ The faded connections and/or nodes in Figure 3 represent the pruned values in th
 
 Choosing which method is most optimal depends on the type of neural network the learning model will work with- structured pruning benefits larger networks that need big changes quickly, while unstructured pruning helps smaller networks make precise changes with minimal change in its structure. 
 
-### Regularization 
+## Regularization 
 Most models have numerous features that contributes to its complexity. Pruning, as mentioned previously, is an effective way of reducing the number of features. However, if deciding what inputs during the feature selection process should be eliminated is unclear, regularization methods may be more effective. 
 +}
 *
@@ -46,7 +46,7 @@ Regularization applies a "penalty" value to features with minimal impact on the 
 Lasso stands for Least Absolute Shrinkage and Selection Operator. Lasso Regression adds a penalty to the loss function based on the coefficients. The L1 term is defined as the sum of the absolute values of the coefficients multiplied by a tuning parameter. Hence, the weights can be penalized to equal zero, resulting in feature selection that automatically identifies and discards irrelevant or redundant variables. 
 
 
-### Ensembling
+## Ensembling
 Ensembling is the method of combining multiple, weaker learning models to aggregate their predictions, promptly identifying the most popular result. There are two well-known ensemble methods: Bagging and boosting. 
 
 Bagging, also known as bootstrap aggregating, works by deriving multiple models from the original dataset and later combining their predictions to determine the final, singular prediction. 
@@ -59,10 +59,32 @@ A base model is created on each of the derived subsets, as shown in Figure #. Th
 Boosting, on the other hand, is a sequential process, where each subsequent model improves upon the previous model. Random samples are fit into the early models and then analyzed for errors. 
 
 ![image](https://github.com/user-attachments/assets/4df955ca-01d8-49e7-9778-f764f1066ee3)
-> *Figure #: Diagram of the Boosting Process*
+> *Figure #: Diagram of the Boosting Process*                        
 
-When the same data is misclassified by the model,
+When an input is misclassified by the model, that data's weight is increased so that the next model can more likely correctly classify it. Figure # shows how the base model makes a prediction on the original data points, which have equal weights. Another model is created based on the dataset with the increased weights of the previously incorrectly predicted observations. In the diagram, the proceeding data now has points that are more/less important when beginning the next model's classifications. A series of constantly updated models results in a singular learning model that makes the final prediction on the whole dataset. This model is called the strong learner and is the weighted mean of all the models before it (known as weak learners). 
 
+## Data Augmentation
+All the regulation techniques so far emphasizes the importance of injecting clean training data. However, data augmentation, done sparingly, takes on the opposite approach to make a model more stable. 
+
+![image](https://github.com/user-attachments/assets/308088ce-b313-40c9-a496-94ca8e2abc32)
+> *Figure #: Example of Visual Data Augmentation*
+
+Figure # shows that data augmentation involves exposing machine learning models to a wider range of input patterns to increase the diversity of the dataset. Various transformations to images, such as the cat shown above, include rotation, zooming, cropping, blurriness (noise injection), and more. This enhances the model's ability to perform successful classification under varying, non-ideal conditions. 
+
+# Underfitting: The Common Con of Regulation Techniques
+The flip side of using the techniques listed above is that, if done incorrectly, can lead to the opposite issue of underfitting, another undesirable behavior of machine learning models where it has not sufficiently captured the relationship between the input and output data to make accurate predictions. 
+
+### Early Stopping
+Looking back at Figure 1, if early stopping occurs at any point before the validation error increases, the training dataset risks being too small and unrepresentative of the intended classification. If the model hasn't had enough epochs to fully capture the training dataset's patterns, it does not reach the complexity necessary to generalize a new dataset. Different from overfitting, an underfitted model shows poor performance in both training and validation. The stopping point is critical in ensuring the learning model is trained just enough to avoid fitting to noise. 
+### Pruning
+Similarly, pruning the dataset too aggressively can lead to a model that is missing important features in the data, hurting performance. When key connections, nodes, or layers are pruned away, the model is rendered unable to capture significant patterns in the dataset. Optimal pruning requires careful consideration of including enough parameters to learn the training data's distribution. 
+### Regularization
+### Ensembling
+For both ensembling methods, the combination of multiple models is what reduces variance and improves generalization. However, if the individual models in the ensemble lack a learned pattern due to the misuse of the other regulation techniques, then the ensemble will lack complexity. On the flip side, if the models are overly diversified with little to no overlap in their understanding of the training data, the ensemble will make inaccurate predictions.
 ### Data Augmentation
-# Comparing and Pitfalls of Each
+While applying noise and transformation to original data can improve generalization by exposing the model to variation, overly aggressive augmentation can distort the training data to no longer reflect the intended pattern. As a result, the learning model would struggle to capture relevant features, making it difficult to generalize actual, unaltered validation data. 
+
+# Conclusion
+Overfitting is a common, undesirable behavior in training machine learning models that results in incorrect predictions when analyzing new data. There are many regulation techniques in place to minimize the risk of this error. However, developers must also find a balance in these techniques to avoid underfitting, another error in training that results in the model failing due to the lack of observed patterns in the dataset. Data scientists must find the sweet spot between underfitting and overfitting to result in a model that can quickly establish a trend given any dataset in its domain. 
+
 # Sources
