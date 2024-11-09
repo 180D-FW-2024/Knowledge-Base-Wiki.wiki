@@ -3,3 +3,11 @@
 Computer Vision is a vast field that is very new and yet relies on princples that have existed for centuries in the likes of linear algebra, mathematics, and physics phenomena with optics and light refraction. It utilizes principles from signal processing, optics. I will dive deep into the basic computational imaging methods that we use to cleverly process images with classical techniques all the way to modern techniques such as Machine Learning, Feature Extraction, etc.
 
 This is very important for real world situations such as cameras that only capture low quality images, poor lighting, blurred images, or trying to look at the image through a different perspective such as synthetic rotation so we can see nuances that were never visible before in the image.
+
+#Signal Processing Theory for Computer Vision
+
+To fully understand signal processing, it is a way of grabbing an input signal of information and using transformative methods on it to receive a desired output signal. One key process in computational imaging is called convolution where we take a function and then convolve with another function to spread it out. For example, convolution is like taking a drop of ink in water and dispersing its characters to the initial function which is the water.
+
+![image](https://github.com/user-attachments/assets/93859fe7-f05a-4b7f-9c12-2fb36050ebb1)
+
+
