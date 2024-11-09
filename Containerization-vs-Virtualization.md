@@ -15,7 +15,7 @@ Virtualization is a technology that enables the creation of multiple simulated e
 </div>
 
 ### Full Virtualization and Para Virtualization
-Furthermore, Virtualization can be divided into two types: full and para virtualization. As the name suggest, full virtualization creates virtual versions of the processor, memory, storage device, and network resource to run on their own dedicated guest OS such that the virtualized environments are unaware they are being virtualized. The goal here is to run binaries from the OSs as userlevel processes on top of the hypervisor. On the other hand, para virtualization essentially lets the guest OS see the real hardware underneath the hypervisor and by relation, access and utilize the real hardware resources. If you would like to dive into the techical details on how this is done, look into how Xen employs tricks like page coloring and exploiting the characteristics of the underlying hardware to achieve this type of virtualization. [4, article name]
+Furthermore, Virtualization can be divided into two types: full and para virtualization. As the name suggest, full virtualization creates virtual versions of the processor, memory, storage device, and network resource to run on their own dedicated guest OS such that the virtualized environments are unaware they are being virtualized. The goal here is to run binaries from the OSs as userlevel processes on top of the hypervisor. On the other hand, para virtualization essentially lets the guest OS see the real hardware underneath the hypervisor and by relation, access and utilize the real hardware resources. If you would like to dive into the technical details on how this is done, look into how Xen employs tricks like page coloring and exploiting the characteristics of the underlying hardware to achieve this type of virtualization. [4]
 
 # What is Containerization?
 Containerization, often associated with technologies like Docker, is a lightweight form of virtualization. Containers virtualize the operating system rather than the hardware, sharing the host OS’s kernel and, in many cases, other components. It promises same level of isolation and security as a virtual machine and is more tightly integrated with the host operating system. Container contains only the application and its dependencies, making it a lightweight and highly portable environment.
@@ -23,21 +23,21 @@ The key components associated with containerization is a container engine to cre
 
 ![container](https://github.com/user-attachments/assets/023299b1-8656-405e-8c46-39808e4aef63)
 
-LXC, Docker, and rkt are the leading container technologies each with their own specialities. To sumamrize, LXC allows multiple running applications on a single OS, Docker does not and instead builds a single application environment. Rkt was built on top of Docker t fix security issues pertaining to root-level access  using image signature verification. [3, article name]
+LXC, Docker, and rkt are the leading container technologies each with their own specialties. To summarize, LXC allows multiple running applications on a single OS, Docker does not and instead builds a single application environment. Rkt was built on top of Docker to fix security issues pertaining to root-level access using image signature verification. [3]
 
 # Performance in Cloud Architecture
-This article will discuss virtualization and containerization in the context of cloud computation as these tend to be the leading industrial application. To do this, we first need to define the 3 critical cloud architectures: Infrastructure as a service (IaaS), Platform as a Service (PaaS), and Software as a Service (SaaS). Infrastructure as a Service is a cloud computing service that provides on-demand access to computing resources such as servers, storage, or networking solutions. Platform as a Service provides a complete environment for developing, running, and managing applications. Developers can build an entire software “platform” on the cloud with common providers such as AWS, GCP, or Azure. Finally, Software as a Service allows users to access and use software applications seamlessly over the internet, where the entire software usually runs natively within a browser. [1, article]
+This article will discuss virtualization and containerization in the context of cloud computation as these tend to be the leading industrial application. To do this, we first need to define the 3 critical cloud architectures: Infrastructure as a service (IaaS), Platform as a Service (PaaS), and Software as a Service (SaaS). Infrastructure as a Service is a cloud computing service that provides on-demand access to computing resources such as servers, storage, or networking solutions. Platform as a Service provides a complete environment for developing, running, and managing applications. Developers can build an entire software “platform” on the cloud with common providers such as AWS, GCP, or Azure. Finally, Software as a Service allows users to access and use software applications seamlessly over the internet, where the entire software usually runs natively within a browser. [1]
 
 ![iaaspaassaas](https://github.com/user-attachments/assets/20887b49-f0d2-4f63-a5f1-b4d93c3bac77)
 
 ### Infrastructure as a service (IaaS)
-IaaS tend to prefer robustness over portability. It should not be a surprise that the better alternative for IaaS is virtualization. Since containers lack OS flexibility, it is difficult to provide a variety of infrastructure to developers if physical machines are broken up into containers. Furthermore, containers, unlike VMs, share a host OS, making them inherently weaker than VMs in terms of security. [3, article]
+IaaS tend to prefer robustness over portability. It should not be a surprise that the better alternative for IaaS is virtualization. Since containers lack OS flexibility, it is difficult to provide a variety of infrastructure to developers if physical machines are broken up into containers. Furthermore, containers, unlike VMs, share a host OS, making them inherently weaker than VMs in terms of security. [3]
 
 ### Software as a Service (SaaS)
-With SaaS, containers tend to be more capable of handling multiple request per second compared to its virtualized counterparts. This lends itself to the fact that SaaS runs as a complete package without the need for changes in the semantics. The product therefore can reach a wider audience and its performance in dealing with this influx of users would determine the quality of the product. [1, article]
+With SaaS, containers tend to be more capable of handling multiple request per second compared to its virtualized counterparts. This lends itself to the fact that SaaS runs as a complete package without the need for changes in the semantics. The product therefore can reach a wider audience and its performance in dealing with this influx of users would determine the quality of the product. [1]
 
 ### Platform as a Service (PaaS)
-With PaaS it not quite as simple. Since it exhibits half of each quality from both side of the architecture extremes, PaaS can be built either with a VM or container with equal sucess. There are three proven ways to implement PaaS:
+With PaaS it not quite as simple. Since it exhibits half of each quality from both side of the architecture extremes, PaaS can be built either with a VM or container with equal success. There are three proven ways to implement PaaS:
 
 <ol>
   <li>An application runs in an application level container directly on the host OS (containers) </li>
@@ -45,7 +45,7 @@ With PaaS it not quite as simple. Since it exhibits half of each quality from bo
   <li>Each application runs in a containers which is ran on a VM that is meant to host applications</li>
 </ol>
 
-A middle-of-the-road  architecture requires a middle-of-the-road approach to best optimize performance. Thats is why option 3 is the most common implementation choice for PaaS vendors. This extra layer of complexity allows applications to be isolated but also utlize and distribute a fair share of CPU time to all applications running on the VM. [2, article]
+A middle-of-the-road  architecture requires a middle-of-the-road approach to best optimize performance. That is why option 3 is the most common implementation choice for PaaS vendors. This extra layer of complexity allows applications to be isolated but also utilize and distribute a fair share of CPU time to all applications running on the VM. [2]
 
 # Practical Tutorial: Setting Up a Virtual Machine and a Docker Container
 ## Virtualization
