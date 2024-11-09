@@ -57,4 +57,6 @@ https://imagej.net/imaging/deconvolution
 
 https://distill.pub/2016/deconv-checkerboard/
 
+https://towardsdatascience.com/magic-of-the-sobel-operator-bbbcb15af20d
+
 
