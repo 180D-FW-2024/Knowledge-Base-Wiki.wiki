@@ -18,6 +18,5 @@ This is extremely powerful if we use deconvolution to grab a blurry input image 
 ![](https://imagej.net/media/imaging/deconvoluted-data.png)
 
 
-
-
-
+# Linear Algebra
+Linear algebra is a major building block in Computer Vision for image processing and detection systems or manipulations of the image. Images in Computer Visions are typically represented as matrices where each pixel is correspondent to an element in the 2D grid system. For grayscale it holds single intensity value and colored images have each pixel contain red green and blue values (RGB). Two important matrices we use are called Prewitt and Sobel filters where it helps get edges of an image for object detection. Linear Algebra helps combat noice by averaging the values through matrix operations and localization accuracy.
