@@ -91,3 +91,15 @@ While applying noise and transformation to original data can improve generalizat
 Overfitting is a common, undesirable behavior in training machine learning models that results in incorrect predictions when analyzing new data. There are many regulation techniques in place to minimize the risk of this error. However, developers must also find a balance in these techniques to avoid underfitting, another error in training that results in the model failing due to the lack of observed patterns in the dataset. Data scientists must find the sweet spot between underfitting and overfitting to result in a model that can quickly establish a trend given any dataset in its domain. 
 
 # Sources
+[1] Paris G., Robilliard D. and Fonlupt C. 2004 International Conference, Evolution Artificielle, Ea 2003 (Marseilles, France: DBLP) Exploring Overfitting in Genetic Programming. Artificial Evolution 267-277 October
+
+[2] Xue Ying 2019 J. Phys.: Conf. Ser. 1168 022022, An Overview of Overfitting and its Solutions. 
+
+[3] Rawat, Apoorva, and Arun Solanki. “Sequence Imputation Using Machine Learning with Early Stopping Mechanism.” 2020 International Conference on Computational Performance Evaluation (ComPE), IEEE, 2020, pp. 859–63, https://doi.org/10.1109/ComPE49325.2020.9200099.
+
+[4] Jain, R. (2020) Why ‘early-stopping’ works as regularization?, Medium. Available at: https://medium.com/@rahuljain13101999/why-early-stopping-works-as-regularization-b9f0a6c2772 (Accessed: 08 November 2024). 
+
+[5] Novita.ai (2024) Understanding the difference: Structured vs unstructured neural pruning, APIs, Serverless and GPU Instance In One AI Cloud - Novita AI. Available at: https://blogs.novita.ai/understanding-the-difference-structured-vs-unstructured-neural-pruning/ (Accessed: 08 November 2024). 
+
+[6] prashant111 (2020) Bagging vs boosting, Kaggle. Available at: https://www.kaggle.com/code/prashant111/bagging-vs-boosting (Accessed: 08 November 2024). 
+
