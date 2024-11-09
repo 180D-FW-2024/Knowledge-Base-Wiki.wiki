@@ -52,9 +52,15 @@ IPFS is still a newer technology that has smaller support and less development t
 
 # References
 https://www.researchgate.net/publication/220080811_An_FPGA-based_system_for_tracking_digital_information_transmitted_via_Peer-to-Peer_protocols
+
 https://www.researchgate.net/publication/261495357_Improvements_on_the_security_of_P2P_file-sharing_system_based_on_JXTA
+
 https://www.researchgate.net/publication/2473566_Incentives_build_robustness_in_BitTorrent
+
 https://dl.acm.org/doi/10.1145/1402946.1402987
+
 https://www.researchgate.net/publication/221260588_Challenges_and_Directions_for_Monitoring_P2P_File_Sharing_Networks_-_or_-_Why_My_Printer_Received_a_DMCA_Takedown_Notice
+
 https://dl.acm.org/doi/10.1145/1030194.1015508
+
 https://www.bittorrent.org/beps/bep_0003.html
