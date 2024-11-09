@@ -9,3 +9,5 @@ A Battery Management System (BMS) is a crucial component for ensuring the safety
 # Power Distribution Network Control of the BMS
 
 ![](https://www.ultralibrarian.com/wp-content/uploads/2023/07/EV-diagram.jpg)
+
+# Challenges of Power Management for EVs
