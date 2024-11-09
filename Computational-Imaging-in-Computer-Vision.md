@@ -26,3 +26,6 @@ Linear algebra is a major building block in Computer Vision for image processing
 
 ![image](https://github.com/user-attachments/assets/161e3a8e-1d19-41ae-a895-a29436ac9d11)
 
+The Sobel Filters detects edges with the matrices applied using a convolution as mentioned in the signal processing section. When these matrices are applied each pixel value is replaced by a weighted sum of the surrounding pixels in the filter. By combining outputs of both vertical and horizontal oriented filters, the gradient magnitude identifies the edges within the image which is essential for computer vision in object detection.
+
+
