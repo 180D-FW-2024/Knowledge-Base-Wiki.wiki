@@ -14,9 +14,9 @@ The illustration below shows how electric energy is utilized throughout the EV.
 ![](https://www.ultralibrarian.com/wp-content/uploads/2023/07/EV-diagram.jpg)
 
 
-# Current Challenges of Power Management for EVs
+# Current Challenges of Power Management for EVs & Future of Automotive BMS 
 
-# Future of Automotive BMS 
+
 # References
 
 https://batteryuniversity.com/article/bu-908-battery-management-system-bms
