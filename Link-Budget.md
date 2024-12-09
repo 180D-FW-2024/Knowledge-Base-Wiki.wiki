@@ -22,9 +22,9 @@ A common metric for gauging system performance is by considering the bit error r
 In wireless communication systems, the channel usually accounts for the majority of the noise incurred by the signal. Noise is anything that clutters the signal, such as atmospheric conditions like temperature and rain and geographical features such as mountains. In the real world, it is impossible for a signal to have zero noise; there will always be some background noise.
 
 The most common metric used to quantify noise is signal to noise ratio (SNR), which is defined as the ratio between the signal’s power and the noise’s power, usually expressed in decibels (dB). The SNR of a signal in dB is given by:
-$$
+```math
 \text{SNR}_{\text{dB}} = 10 \cdot \log_{10} \left( \frac{P_{\text{signal}}}{P_{\text{noise}}} \right).
-$$
+```
 From now on, $\text{SNR}_{\text{dB}}$ and $\text{SNR}$ will be used interchangeably.
 
 High SNR means that the signal is very clear, and the receiver should not have a hard time deciphering the original information. Low SNR means that the signal is garbled, and the receiver may err during the decoding process. In particular, there exists a specific SNR such that the link just barely closes, and such that any lower SNR will not close the link.
@@ -36,9 +36,9 @@ Assuming a real signal, the AWGN channel is therefore represented as a timeserie
 
 ## Link Budget Overview
 The efficacy of a communications system is therefore determined by the SNR at the receiver. We use link budget computations to predict whether the required SNR is attained, and if so, under what conditions. In its most general form, link budgets compute the following: 
-$$
+```math
 P_{\text{received}} = P_{\text{transmitted}} + G - L,
-$$
+```
 where
 - $P_{\text{received}}$: Power at receiver
 - $P_{\text{transmitted}}$: Transmitted power
@@ -73,9 +73,9 @@ To achieve a BER of $10^{-6}$, the LDPC-coded signal requires an SNR of 4 dB, wh
 Particularly in space to ground satellite communications systems, free space path loss (FSPL) is a key component of the link budget because it sets a baseline expectation for signal loss due purely to the distance and frequency used. Knowing the FSPL allows engineers to assess whether the remaining components in the link budget—transmit power, antenna gains, and other losses are adequate to deliver a signal that meets the minimum required SNR at the receiver. For long-range communications systems, the FSPL is usually the largest source of signal loss.
 
 FSPL is computed using the Friis transmission formula, which states a relationship between the transmitted and received powers in a radio system. The formula for the FSPL is given as
-$$
+```math
 \frac{P_{\text{received}}}{P_{\text{transmitted}}} = \left( \frac{4\pi d f}{c} \right)^2,
-$$
+```
 where d is the distance between the receiver and transmitter, f is the frequency of the signal, and c is the speed of light. Notice that as distance increases, the FSPL increases quadratically. 
 
 ### Atmospheric Loss
