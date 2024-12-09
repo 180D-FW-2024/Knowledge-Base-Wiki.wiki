@@ -47,7 +47,7 @@ where
 
 The figure below shows an example of a link budget computation.
 
-![](https://www.researchgate.net/figure/992-744LDPC-coding-bit-error-rate-performance-curve-As-can-be-seen-from-the-above_fig1_320069671)
+![Link Budget Example](https://www.cdt21.com/wp/wp-content/uploads/design_guide/LinkBudgetChart.gif)
 
 In this example, the signal experiences some losses in the form of cables and transmissions. Then the transmit antenna adds some gain to the signal, after which the signal experiences most of its loss in the channel. When the signal reaches the receiver, the antenna amplifies it, and then the hardware attenuates it again. The received SNR is above the required SNR, so the link closes.
 
@@ -64,7 +64,7 @@ Antenna gain describes how well the transmitter antenna directs power. It is mea
 ### Coding Gain
 The practice of encoding information bits introduces redundancy, making it easier for the receiver to successfully decode the bits. This increase in performance can be represented by a so-called coding gain. To see why, consider the following figure, which plots BER against SNR of two signals, one uncoded and one with LDPC encoding, on a semi-log plot. These plots are called waterfall curves due to the steep drop-off in BER observed above a certain SNR.
 
-![LDPC BER Curves](./ber_curves.png)
+![LDPC BER Curves](https://www.researchgate.net/publication/320069671/figure/fig1/AS:543465458737153@1506583670772/992-744LDPC-coding-bit-error-rate-performance-curve-As-can-be-seen-from-the-above.png)
 
 To achieve a BER of $10^{-6}$, the LDPC-coded signal requires an SNR of 4 dB, while the uncoded signal requires an SNR of 10 dB. In this case, the addition of LDPC encoding introduces a gain of 6 dB.
 
