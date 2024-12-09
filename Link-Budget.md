@@ -47,7 +47,7 @@ where
 
 The figure below shows an example of a link budget computation.
 
-![Link budget example](./link_budget_ex.png)
+![](https://www.researchgate.net/figure/992-744LDPC-coding-bit-error-rate-performance-curve-As-can-be-seen-from-the-above_fig1_320069671)
 
 In this example, the signal experiences some losses in the form of cables and transmissions. Then the transmit antenna adds some gain to the signal, after which the signal experiences most of its loss in the channel. When the signal reaches the receiver, the antenna amplifies it, and then the hardware attenuates it again. The received SNR is above the required SNR, so the link closes.
 
