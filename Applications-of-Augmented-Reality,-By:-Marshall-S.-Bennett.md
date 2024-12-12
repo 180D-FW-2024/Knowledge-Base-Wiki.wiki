@@ -105,4 +105,4 @@ Technology for Augmented Reality (AR) has not only evolved remarkably over time 
 6. Self Created Images
 7. https://medcitynews.com/2019/09/the-benefits-of-ar-in-healthcare/
 8. Self Created Image
-9.[https://www.nasa.gov/missions/station/nine-ways-we-use-ar-and-vr-on-the-international-space- station/](https://www.nasa.gov/missions/station/nine-ways-we-use-ar-and-vr-on-the-international-space-) NASA
+9. [https://www.nasa.gov/missions/station/nine-ways-we-use-ar-and-vr-on-the-international-space- station/](https://www.nasa.gov/missions/station/nine-ways-we-use-ar-and-vr-on-the-international-space-) NASA
