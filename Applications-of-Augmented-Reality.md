@@ -1,4 +1,4 @@
-## By Marshall S. Bennett
+### By Marshall S. Bennett
 
 # Introduction
 
