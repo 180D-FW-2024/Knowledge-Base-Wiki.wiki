@@ -99,7 +99,7 @@ Technology for Augmented Reality (AR) has not only evolved remarkably over time 
 
 1. Julier, Simon & Baillot, Yohan & Lanzagorta, Marco & Brown, Dennis & Rosenblum, Lawrence. (2004). BARS: Battlefield Augmented Reality System. 
 2. https://www.wired.com/2013/12/glasshole/ Ariel Zambelich for Wired
-3.https://www.nationaldefensemagazine.org/articles/2018/10/31/navys-f-35-helmet-problem-fixed-with-tv-technology K2 Communications
+3. https://www.nationaldefensemagazine.org/articles/2018/10/31/navys-f-35-helmet-problem-fixed-with-tv-technology K2 Communications
 4. https://zealar.com.au/explore-how-marker-based-ar-works-for-your-business/
 5. Self Created Image
 6. Self Created Images
