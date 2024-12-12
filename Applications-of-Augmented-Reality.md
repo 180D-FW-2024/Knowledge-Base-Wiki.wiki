@@ -1,3 +1,5 @@
+## By Marshall S. Bennett
+
 # Introduction
 
 Augmented Reality, or AR, is a form of virtual reality where the real world is retained as part of the experience, and computer generated 3-D content is overlaid on top of the environment and can be interacted with as though it was an actual object placed in the real world. Augmented Reality can range from many different categories, such as constructive AR, where the information and content added is additive to the real world, or destructive AR, where the real world is less of a factor and is more covered up. As such, there are thousands of applications for Augmented Reality, and this article will do its best to explain the existing technologies, and how they can be used in the future.
