@@ -55,7 +55,7 @@ Certain Large Language Models, such as Gemini and ChatGPT, are not restricted to
 
 Since LLMs use predictive decision making, their outputs are based on probabilities derived from their datasets as opposed to verified knowledge or logical reasoning. This may result in inaccurate or illogical statements, especially when attempting to generate information outside the scope of its training data. While outputs may appear reasonable, they can hold inconsistencies with real-world information. Such issues are resolved through validation processes in testing.
 
-<img src="https://global.discourse-cdn.com/openai1/optimized/4X/5/c/0/5c0d5882b9651fab40a71246423bdd0f9781b0e6_2_509x499.jpeg" width="400" />
+<img src="https://github.com/user-attachments/assets/2bd9d654-e286-402f-847e-051faa382ab5" width="400" />
 
 > Figure 4: ChatGPT incorrectly responding to question 
 
