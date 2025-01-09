@@ -152,6 +152,13 @@ Technology for Augmented Reality (AR) has not only evolved remarkably over time 
 12. https://nianticlabs.com/news/realityblending-announcement
 13. https://www.wired.com/2013/12/glasshole/
 14. https://www.nasa.gov/missions/station/nine-ways-we-use-ar-and-vr-on-the-international-space-station/
+15. https://developers.google.com/ar/develop/unity-arf/getting-started-ar-foundation
+16. https://developer.apple.com/augmented-reality/arkit/
+17. https://unity.com/solutions/xr/ar
+18. https://www.unrealengine.com/en-US/xr
+19. https://www.electronicspecifier.com/products/vr-ar/imu-improves-virtual-and-augmented-reality-applications
+20. https://www.andreasjakl.com/basics-of-ar-slam-simultaneous-localization-and-mapping/
+
 
 
 # Image Citations
