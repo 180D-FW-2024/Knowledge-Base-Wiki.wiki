@@ -474,6 +474,24 @@ plt.show()
 
 As you can see in the confusion matrix, the model is more prone to make prediction errors for similar words such as "no" and "go" or "go" and "down". This suggests that certain commands might require additional tuning, perhaps with more training data or by enhancing the preprocessing steps to capture subtle differences in similar audio signals.
 
+## Limitations and Challenges
+
+The speech recognition system described above provides a solid foundation for audio classification. However, it is important to understand its limitations.
+
+**Environmental Constraints**
+- Performance may degrade in noisy environments
+- Background sounds can interfere with recognition accuracy
+- Model may struggle with varying microphone qualities
+
+**Resource Requirements**
+- Audio-to-spectrogram conversion is computationally expensive
+- Real-time processing requires sufficient CPU/GPU resources
+
+**Speaker Variability**
+- The speaker's accent may impact performance
+- Voice variations (pitch, speed, emotion) can impact accuracy
+- Distance from the microphone affects recognition
+
 ## References
 
 1. **ScienceDirect on Spectrograms**  
@@ -496,3 +514,8 @@ As you can see in the confusion matrix, the model is more prone to make predicti
 
 7. **Deepgram - Python Audio Libraries**  
    *"Best Python Audio Libraries for Speech Recognition in 2023."* Deepgram, [https://deepgram.com/learn/best-python-audio-libraries-for-speech-recognition-in-2023](https://deepgram.com/learn/best-python-audio-libraries-for-speech-recognition-in-2023).
+
+
+
+
+
