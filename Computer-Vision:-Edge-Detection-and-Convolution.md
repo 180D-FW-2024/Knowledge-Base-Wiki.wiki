@@ -59,7 +59,12 @@ Further alterations can then be made to this principle matrix to further emphasi
 
 > Figure 8: Image with Prewitt filter applied
 
-While it may seem perfect, central differencing is extremely prone to noise which is also what the Prewitt and Sobel filter somewhat attempt to solve. The main reason for this is that the derivative is a subtracting operation. Despite this operation, variance (noise) adds up causing noise to have greater influence and ultimately destroy an image.
+While it may seem perfect, central differencing is extremely prone to noise which is also what the Prewitt and Sobel filter somewhat attempt to solve. The best way to explain this is that noise creates high frequency zones (zones with rapid change in lighting values) within an image, essentially a false edge in an image. As a result, when the kernel slides over the adjacent points to the noise, it will cause the pixel to have a different value that what was expected. Ultimately, noise disrupts the edge detection process causing noise to be amplified. 
+
+| Filter  | Central Differencing | Prewitt | Sobel |
+| ------------- | ------------- |------------- | ------------- |
+| Pro  | Simple, Fast  | Better on uniform lighting | Better localization, Best at handling noise |
+| Con | Most sensitive to noise  | Less precise than Sobell in high gradient areas| Over smoothing, less effective on uniform lighting  |
 
 ## Bilateral filtering
 The solution to the issue of noise is known as a bilateral filter. The bilateral filter aims to maintain the edges in a picture while also blurring out the noise that plagued the central differencing filter. Before introducing the filter, we must first introduce a Gaussian distribution and its application on a kernel. The distribution takes on the form of a bell where values at the extremities are less likely to occur while values near the center are more likely to occur. The drop-off and the width of the curve are parameterized by the value 𝝈. As for its use as a kernel, we can use the distribution to blur images where the pixel of interest is weighed heavily while the surrounding pixels’ influence steadily wanes as we get further from the pixel. This blur, known as a Gaussian blur, places heavy importance on localization allowing areas with noise to have surrounding pixels help determine the final value of the pixel.
