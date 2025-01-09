@@ -128,7 +128,7 @@ Scaling for Multi-User Experiences: Collaborative AR applications, such as multi
 ## The Future of AR Technology
 
 As AR continues to evolve, emerging technologies like 5G and edge computing promise to address some of these challenges. Faster network speeds and reduced latency will enable cloud-based processing, offloading intensive tasks from devices and improving battery life. Additionally, advances in machine learning will likely enhance the accuracy of algorithms, making AR experiences even more realistic and accessible.
-By understanding the technical frameworks and challenges of AR, we not only gain a deeper appreciation for the technology but also glimpse the immense potential it holds for reshaping our interaction with the world around us. AR is not just a tool for enhancing reality—it is a frontier that continues to push the boundaries of what is possible.
+By understanding the technical frameworks and challenges of AR, we not only gain a deeper appreciation for the technology but also glimpse the immense potential it holds for reshaping our interaction with the world around us. AR is not just a tool for enhancing reality, it is a frontier that continues to push the boundaries of what is possible.
 
 
 # Conclusion
