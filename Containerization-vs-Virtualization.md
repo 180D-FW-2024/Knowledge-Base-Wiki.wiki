@@ -25,6 +25,25 @@ The key components associated with containerization is a container engine to cre
 
 LXC, Docker, and rkt are the leading container technologies each with their own specialties. To summarize, LXC allows multiple running applications on a single OS, Docker does not and instead builds a single application environment. Rkt was built on top of Docker to fix security issues pertaining to root-level access using image signature verification. [3]
 
+<div align="center">
+
+| Feature                | Virtualization                          | Containerization                      |
+|-----------------------|-----------------------------------------|--------------------------------------|
+| **Technology**        | Hypervisor (e.g., VMware, Hyper-V)      | Container Engine (e.g., Docker)      |
+| **Isolation Level**   | Hardware-level isolation (VMs)          | OS-level isolation (Containers)      |
+| **Boot Time**         | Minutes (OS boot required)              | Seconds (Shares host OS kernel)      |
+| **Resource Usage**    | High (includes full OS per VM)          | Low (lightweight and efficient)      |
+| **OS Compatibility**  | Runs different OS types per VM          | Typically uses the host OS kernel    |
+| **Portability**       | Less portable due to OS dependencies    | Highly portable across environments  |
+| **Security**          | Strong isolation (dedicated OS)         | Weaker isolation (shared kernel)     |
+| **Performance**       | Lower due to hypervisor overhead        | Near-native performance              |
+| **Use Case**          | Legacy applications, full OS needs      | Microservices, cloud-native apps     |
+| **Management Tools**  | VMware vSphere, Microsoft SCVMM         | Docker, Kubernetes                   |
+| **Resource Overhead** | Higher (CPU, RAM)                      | Lower (shares binaries/libraries)    |
+| **Scalability**       | Moderate scalability                   | High scalability and flexibility     |
+
+</div>
+
 # Performance in Cloud Architecture
 This article will discuss virtualization and containerization in the context of cloud computation as these tend to be the leading industrial application. To do this, we first need to define the 3 critical cloud architectures: Infrastructure as a service (IaaS), Platform as a Service (PaaS), and Software as a Service (SaaS). Infrastructure as a Service is a cloud computing service that provides on-demand access to computing resources such as servers, storage, or networking solutions. Platform as a Service provides a complete environment for developing, running, and managing applications. Developers can build an entire software “platform” on the cloud with common providers such as AWS, GCP, or Azure. Finally, Software as a Service allows users to access and use software applications seamlessly over the internet, where the entire software usually runs natively within a browser. [1]
 
