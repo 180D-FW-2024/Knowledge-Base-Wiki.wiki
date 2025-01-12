@@ -25,6 +25,7 @@ The key components associated with containerization is a container engine to cre
 
 LXC, Docker, and rkt are the leading container technologies each with their own specialties. To summarize, LXC allows multiple running applications on a single OS, Docker does not and instead builds a single application environment. Rkt was built on top of Docker to fix security issues pertaining to root-level access using image signature verification. [3]
 
+# Comparing Virtualization and Containerization
 <div align="center">
 
 | Feature                | Virtualization                          | Containerization                      |
