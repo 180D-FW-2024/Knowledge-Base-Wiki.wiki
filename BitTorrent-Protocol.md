@@ -14,7 +14,10 @@ To begin the torrenting process, a user needs to create a `.torrent` file. The c
 Trackers are servers that help peers locate one another or find others who have the file or parts of it. Once the peer connects to the tracker, it receives a list of other peers that it can request pieces from. Additionally, trackers are  broken into 2 categories, public and private. Public trackers are open to anyone that can access the internet and private ones are hosted on invite only websites or within a business's network. 
 
 ### Swarming
-BitTorrent breaks down files into pieces that are then divided into blocks around 16 KB in size. Once in this smaller size, they are transmitted over the network by swarming. This allows peers to upload pieces of data already received while downloading pieces they still need. 
+Swarming in torrenting is when there is simultaneous downloading of different pieces of a file from multiple peers in the network. Instead of downloading a file sequentially from a single source, swarming lets users request and retrieve parts of the file from various peers who already possess those parts. This parallel downloading significantly increases speed and efficiency since it uses the collective bandwidth of all participating peers.
+
+#### Swarming Example
+When a new movie or game file is released on a torrent platform, many users download it simultaneously. Each user acts as a downloader and uploader, contributing small pieces of the file to others.
 
 ### Piece selection
 In order to make sure there is a balanced distribution of pieces and bottlenecking is reduced, BitTorrent uses "rarest-first" selection where peers prioritize downloading the least available pieces within the network. This means that pieces are usually downloaded out of order and are rearranged later by the client. This helps maintain a well-distributed swarm, where even less common pieces are likely to be available.
@@ -23,6 +26,10 @@ To keep the network strong and reliable, BitTorrent also uses a "tit-for"tat" st
 
 ### Choking
 BitTorrent controls its bandwidth by choking; this is where a seeder only sends data to a limited number of leechers at a given moment. Seeders select specific leechers through an "unchoking" process, where peers actively sharing parts of the file are favored. Optimistic unchoking is then used every 30 seconds or so to allow for new dynamic connections. If the optimistically unchoked peer reciprocates by uploading data, it will likely become a preferred peer in the regular unchoking rotation. 
+
+#### Choking Examples
+1. A peer with a slow or unreliable upload speed may be choked by others to avoid wasting bandwidth on inefficient transfers.
+2. A seeder limits uploads to the top 4 peers actively sharing data, while temporarily denying uploads to less active or non-contributing peers
 
 ### NAT and Port Management
 While BitTorrent can use either TCP or UDP, it is more commonly seen with TCP as each peer manages their own open TCP ports to allow for connections. Torrent clients typically use the port numbers from 6881 to 6889 but they can also be configured by the user. Oftentimes, firewalls and routers might try to block connections from torrents but many torrent clients support NAT traversal techniques like UPnP (Universal plug and play) to allow port forwarding on routers automatically.
@@ -49,6 +56,20 @@ IPFS offers more privacy features through content addressing and by default, com
 IPFS addresses the availability issue of BitTorrent by storing copies of each file premanently in distributed nodes. It also allows files to be found and accessed as long as any node on the network has them, rather than relying on voluntary seeders. 
 
 IPFS is still a newer technology that has smaller support and less development than BitTorrent. There are still major tradeoffs with having this more secure protocol. BitTorrent is easily accessible and has multiple clients (uTorrent, qBitTorrent, Deluge, etc.) for any average consumer to pick up and use. 
+
+### Table Comparing HTTP, IPFS, and BitTorrent
+
+| Feature              | HTTP                         | IPFS                         | BitTorrent                    |
+|----------------------|------------------------------|------------------------------|-------------------------------|
+| **Type**            | Client-server               | Distributed content network | Peer-to-peer file-sharing    |
+| **Data Storage**    | Centralized                 | Decentralized, content-addressable | Decentralized                |
+| **Reliability**     | Dependent on server availability | Content available as long as peers store it | Dependent on seeders/peers  |
+| **Scalability**     | Limited to server capacity  | Scales with peer contribution | Scales with peer participation |
+| **Speed**           | Server bandwidth-dependent | Peer-based, fast retrieval of content | Fast for popular files with many seeders |
+| **Privacy**         | Server logs data requests  | Somewhat private; no central server | IPs visible to peers         |
+| **Best For**        | Simple, one-to-one downloads | Hosting and sharing persistent content | Sharing large files efficiently |
+
+---
 
 # References
 https://www.researchgate.net/publication/261495357_Improvements_on_the_security_of_P2P_file-sharing_system_based_on_JXTA
