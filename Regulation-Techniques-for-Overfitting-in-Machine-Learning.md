@@ -87,8 +87,17 @@ For both ensembling methods, the combination of multiple models is what reduces 
 ### Data Augmentation
 While applying noise and transformation to original data can improve generalization by exposing the model to variation, overly aggressive augmentation can distort the training data to no longer reflect the intended pattern. As a result, the learning model would struggle to capture relevant features, making it difficult to generalize actual, unaltered validation data. 
 
+| Technique          | Advantages                            | Disadvantages                          | Best for                     |
+|--------------------|----------------------------------------|----------------------------------------|-----------------------------|
+| Early Stopping     | Prevents overfitting, reduces training time | Requires reliable validation set       | Limited computational resources |
+| Pruning            | Simplifies models, removes redundant features | Risk of removing critical features     | Large networks, interpretable models |
+| Regularization     | Improves generalization, flexible adjustments | Slows training, requires tuning         | Sparse or dense datasets |
+| Ensembling         | Improves accuracy, reduces variance   | Computationally expensive              | High-stakes tasks |
+| Data Augmentation  | Enhances dataset diversity           | Requires domain knowledge, risks distortion | Image/audio data |
+
+
 # Conclusion
-Overfitting is a common, undesirable behavior in training machine learning models that results in incorrect predictions when analyzing new data. There are many regulation techniques in place to minimize the risk of this error. However, developers must also find a balance in these techniques to avoid underfitting, another error in training that results in the model failing due to the lack of observed patterns in the dataset. Data scientists must find the sweet spot between underfitting and overfitting to result in a model that can quickly establish a trend given any dataset in its domain. 
+Overfitting is a common, undesirable behavior in training machine learning models that results in incorrect predictions when analyzing new data. There are many regulation techniques in place to minimize the risk of this error. However, developers must also find a balance in these techniques to avoid underfitting, another error in training that results in the model failing due to the lack of observed patterns in the dataset. Data scientists must find the sweet spot between underfitting and overfitting to result in a model that can quickly establish a trend given any dataset in its domain. By understanding the tradeoffs, developers can design models that perform well across a real-world variety of applications, ensuring reliability and robustness, simultaneously.
 
 # Sources
 [1] Paris G., Robilliard D. and Fonlupt C. 2004 International Conference, Evolution Artificielle, Ea 2003 (Marseilles, France: DBLP) Exploring Overfitting in Genetic Programming. Artificial Evolution 267-277 October
