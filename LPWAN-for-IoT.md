@@ -22,9 +22,9 @@ Depending on the provider, both LTE-M and NB-IoT can support Power Save Mode (PS
 
 eDRX allows end devices to periodically nap while listening for downlink messages, as the network will buffer downlink messages during eDRX cycles. Thus, depending on the sleep duration, there may be an increase in downlink latency. However, devices can swiftly swap to active state to perform uplink communications [6].
 
-With PSM, end devices remain connected while sleeping in-between transmissions for an agreed period with the network operator. Otherwise, the end device would need to continue listening for paging (new information?) from upstream, draining battery. Unlike eDRX, both uplink and downlink transmissions are delayed until PSM ends. Because the sleep period is much longer than eDRX cycles, PSM is less suitable for applications requiring low latency [6].
+PSM is similar to eDRX but for a longer period of time and a deeper sleep that consumes less energy. In PSM, end devices remain connected while sleeping in-between transmissions for an agreed period with the network operator without listening for paging (new connections) from upstream. Unlike eDRX, both uplink and downlink transmissions are delayed until PSM ends. Because the sleep period is much longer than eDRX cycles, PSM is less suitable for applications requiring low latency [6].
 
-The figure below illustrates PSM and eDRX’s role in-between transmissions.
+The figure below illustrates PSM and eDRX’s role in-between transmissions. As explained previously, eDRX is periodically broken when checking for paging whereas PSM spans a long duration of time without checking and uses less energy.
 
 | <a href="url"><img src="https://github.com/user-attachments/assets/51381604-f77f-4ceb-8a2d-748588b8b52d" width="600" ></a> |
 |:--:| 
@@ -34,7 +34,7 @@ The figure below illustrates PSM and eDRX’s role in-between transmissions.
 LoRaWAN and Sigfox, which operate on the unlicensed spectrum, have duty cycles that limit their usage of the industrial, scientific, and medical (ISM) spectrum due to legal restrictions [4]. With their transmission limits and lower bandwidth, these technologies are not suited for applications requiring low latency, but their long range and efficient power consumption make them handy for collecting and periodically sending data in remote areas.
 
 # Popular LPWAN Technologies
-(in order of decreasing power consumption and bandwidth, opposite to range)
+Here is a brief overview of several popular LPWAN technologies, given in order of decreasing power consumption and bandwidth and consequently increasing range:
 
 | <a href="url"><img src="https://github.com/user-attachments/assets/29f67b31-2325-4918-b390-1798530879ca" width="750" ></a> |
 |:--:| 
@@ -68,10 +68,7 @@ Because LoRaWAN-connected devices broadcast to all nearby gateways, communicatio
 ## SigFox
 Of the popular LPWANs, SigFox offers the most range and power efficiency, at the cost of transmission frequency, bandwidth, and payload size. Uplink packets can store 12 data bytes, downlink 8 bytes, over 40 km of range. Similar to LoRaWAN, downlink transmissions are initiated by the uplink. Sigfox uses a 100 Hz ultra-narrowband frequency, which reduces required transmission power by increasing the signal-to-noise ratio [3].
 
-With a 1% duty cycle restriction for fairness and traffic regulation, devices can use the channel for at most 36 seconds per hour, or 6 messages per hour [4]. Because uplink transmission cannot always be acknowledged, devices broadcast three duplicate messages via different frequency channels to ensure transmission reliability [2].
-
-# Applications
-stub
+With a 1% duty cycle restriction for fairness and traffic regulation, devices can use the channel for at most 36 seconds per hour, or 6 messages per hour [4]. Because uplink transmission cannot always be acknowledged, devices broadcast a message 3 times via different frequency channels to ensure transmission reliability [2].
 
 # References
 [1] Wolbert, Derrick. “What is LPWAN? (low-power wide-area network)?” Hologram. Accessed: Nov. 1, 2024. [Online.] Available: https://www.hologram.io/blog/what-is-lpwan/
