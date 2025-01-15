@@ -90,7 +90,7 @@ While applying noise and transformation to original data can improve generalizat
 # Conclusion
 Overfitting is a common, undesirable behavior in training machine learning models that results in incorrect predictions when analyzing new data. There are many regulation techniques in place to minimize the risk of this error. However, developers must also find a balance in these techniques to avoid underfitting, another error in training that results in the model failing due to the lack of observed patterns in the dataset.
 
-###Comparision Via Table
+### Comparision Via Table
 | Technique          | Advantages                            | Disadvantages                          | Best for                     |
 |--------------------|----------------------------------------|----------------------------------------|-----------------------------|
 | Early Stopping     | Prevents overfitting, reduces training time | Requires reliable validation set       | Limited computational resources |
