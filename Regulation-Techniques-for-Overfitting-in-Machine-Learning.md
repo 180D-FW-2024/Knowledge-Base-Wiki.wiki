@@ -93,11 +93,11 @@ Overfitting is a common, undesirable behavior in training machine learning model
 ### Comparision Via Table
 | Technique          | Advantages                            | Disadvantages                          | Best for                     |
 |--------------------|----------------------------------------|----------------------------------------|-----------------------------|
-| Early Stopping     | Prevents overfitting, reduces training time | Requires reliable validation set       | Limited computational resources |
-| Pruning            | Simplifies models, removes redundant features | Risk of removing critical features     | Large networks, interpretable models |
-| Regularization     | Improves generalization, flexible adjustments | Slows training, requires tuning         | Sparse or dense datasets |
-| Ensembling         | Improves accuracy, reduces variance   | Computationally expensive              | High-stakes tasks |
-| Data Augmentation  | Enhances dataset diversity           | Requires domain knowledge, risks distortion | Image/audio data |
+| Early Stopping     | Prevents overfitting, reduces training time, improves efficiency | Requires reliable validation set and careful monitoring      | Models with sufficient training and limited computational resources |
+| Pruning            | Simplifies models, removes redundant features | Risk of removing critical features, can lead to underfitting     | Large networks, interpretable models |
+| Regularization     | Improves generalization, flexible adjustments, fixes over-reliance on specific features | Slows training, requires tuning         | Sparse or dense datasets, feature-rich environments |
+| Ensembling         | Improves accuracy, reduces variance, combines strengths of multiple models   | Computationally expensive, prone to overfitting              | High-stakes tasks, such as medical diagnostics or financial forecasting |
+| Data Augmentation  | Enhances dataset diversity, makes models robust to varying inputs           | Requires domain knowledge, risks distortion/unrealistic patterns | Image/audio data |
 
 Data scientists must find the sweet spot between underfitting and overfitting to result in a model that can quickly establish a trend given any dataset in its domain. By understanding the tradeoffs, developers can design models that perform well across a real-world variety of applications, ensuring reliability and robustness, simultaneously.
 
