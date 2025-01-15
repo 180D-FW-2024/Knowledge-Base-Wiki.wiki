@@ -1,3 +1,18 @@
+# Table of Contents
+
+1. [Introduction](#introduction)
+2. [WLAN SoCs Overview](#wlan-socs-overview)
+   - [What to Look for in WLAN SoCs](#what-to-look-for-in-wlan-socs)
+3. [Espressif Systems](#espressif-systems)
+   - [ESP8266 (ESP01)](#esp8266-esp01)
+   - [ESP32 (ESP32-S3)](#esp32-esp32-s3)
+   - [Other ESP Modules](#other-esp-modules)
+4. [Raspberry Pi Pico W](#raspberry-pi-pico-w)
+5. [Accessing the 5GHz Band](#accessing-the-5ghz-band)
+   - [Realtek RTL8720DN](#realtek-rtl8720dn)
+6. [Conclusion](#conclusion)
+7. [References](#references)
+
 # Introduction
 
 With seemingly everything being connected via WiFi from your smartphone to your lights, there seems be to an emergent market for an IoT version of nearly everything one uses. As a result, it's critical to look at the various budget-friendly WLAN system-on-chips that offer an all-in-one solution for IoT devices. These devices have built in WLAN compatibility as well as an onboard microcontroller unit (MCU) creating a streamlined option for developers by being simple to use requiring basic circuity and often offering support for familiar languages with simple libraries for easy wireless support.
