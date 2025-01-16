@@ -47,6 +47,9 @@ Different sophisticated techniques are used in advanced machine learning attacks
 
 This diagram shows how adversarial attacks can manipulate voice recognition systems by adding very slight perturbations to input signals. Like previous attacks in computer vision, these thoughtfully crafted changes can deceive voice commands in a manner that is almost entirely impossible for the human ear to detect. That is a significant weakness of current voice recognition technologies.
 
+![WX20250115-171325@2x](https://github.com/user-attachments/assets/aecaac5f-8ec0-4a33-be30-eeb6cd83c3f8)
+
+
 ## Knowledge Requirements Against Adversary
 
 How effective different attack vectors are usually depends on the level of system knowledge needed from an attacker. Black box attacks succeed with little system knowledge, in contrast to white box attacks, which require deep knowledge of the target system's implementation. The results have important implications for security and defense strategy development, considering the distinction. Different attack types depend sensitively on the availability of system information.
