@@ -116,7 +116,11 @@ The RTL8720DN is considerably less popular amongst hobbyists than the previous S
 
 # Conclusion
 
-Depending on your needs, the SoCs listed above could offer an adequate solution. For those looking for great Arduino C library support and a wide list of options for many use cases, consider looking at the offerings from Espressif. If great Micropython support, easy flashing, and plentiful and easy to use GPIO is important consider the Pi Pico W. If you are okay with less library support but need to access to the 5GHz band is needed consider using the Realtek RTL8720DN. Importantly, this article didn't consider the power consumption or the data rate/stability of the WiFi module which may influence one's decision. Overall, WLAN SoCs are a great way to simplify your IoT projects but the exact model that best fits a project is difficult to choose, fortunately the low cost of the SoCs offer an inexpensive way to experiment. 
+Depending on your needs, the SoCs listed above could offer an adequate solution. For those looking for great Arduino C library support and a wide list of options for many use cases, consider looking at the offerings from Espressif. If great Micropython support, easy flashing, and plentiful and easy to use GPIO is important consider the Pi Pico W. If you are okay with less library support but need to access to the 5GHz band is needed consider using the Realtek RTL8720DN. 
+
+Overall, for hobbyist projects something like the Pi Pico W works great with plenty of library and community sport and an easy to use IDE (Thonny). If one is looking for consumer grade devices, the ESP series offer a slightly stronger price to performance, at the cost of ease of flashing. However, that doesn't discount them from being usable for the hobbyist as they have plenty of community support. The Realtek is more suited for professional products, with a lot less community support and more specific use case. 
+
+Importantly, this article didn't consider the power consumption or the data rate/stability of the WiFi module which may influence one's decision. Overall, WLAN SoCs are a great way to simplify your IoT projects but the exact model that best fits a project is difficult to choose, fortunately the low cost of the SoCs offer an inexpensive way to experiment. 
 
 
 References:
