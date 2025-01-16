@@ -12,7 +12,7 @@ In signal processing, it plays a pivotal role to transform the raw pixels in ima
 
 This is extremely powerful if we use deconvolution to grab a blurry input image and perform a deconvolution operation to minimize the blur in pixels. Here is one example where signal processing is used to perform such an operation on the image. In the example below, this is a an image with blurred features and it is essentially through a de-convolved process to grab specific features albeit not being complete.
 
-![](https://imagej.net/media/imaging/deconvoluted-data.png)
+![image](https://github.com/user-attachments/assets/49d9c3c1-ea1f-496e-9b21-1c957c3416b3)
 
 
 # Linear Algebra
