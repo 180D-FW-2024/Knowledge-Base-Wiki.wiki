@@ -6,10 +6,7 @@ This is very important for real world situations such as cameras that only captu
 
 # Signal Processing Theories 
 
-To fully understand signal processing, it is a way of grabbing an input signal of information and using transformative methods on it to receive a desired output signal. One key process in computational imaging is called convolution where we take a function and then convolve with another function to spread it out. For example, convolution is like taking a drop of ink in water and dispersing its characters to the initial function which is the water.
-
-
-The convolution equation that is held is the following where a function f is shifted by a function g where their overlapping values are multiplied and the results are summed over a period of time. This is essential for filtering and signal analysis especially in image processing.
+In signal processing, it plays a pivotal role to transform the raw pixels in image data to important visual information. Since Images are considered as 2D signals, convolution is a fundamental tool to combine two functions which is very important for edge detection, feature enhancement, and many other techniques in computational imaging for computer vision.
 
 ![image](https://github.com/user-attachments/assets/740c610b-0ea6-429c-a417-509c60c1e1a6)
 
