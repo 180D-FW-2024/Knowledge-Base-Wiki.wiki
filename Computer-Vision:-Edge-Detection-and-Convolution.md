@@ -67,11 +67,11 @@ While it may seem perfect, central differencing is extremely prone to noise whic
 | Con | Most sensitive to noise  | Less precise than Sobell in high gradient areas| Over smoothing, less effective on uniform lighting  |
 
 ## Bilateral filtering
-The solution to the issue of noise is known as a bilateral filter. The bilateral filter aims to maintain the edges in a picture while also blurring out the noise that plagued the central differencing filter. Before introducing the filter, we must first introduce a Gaussian distribution and its application on a kernel. The distribution takes on the form of a bell where values at the extremities are less likely to occur while values near the center are more likely to occur. The drop-off and the width of the curve are parameterized by the value 𝝈. As for its use as a kernel, we can use the distribution to blur images where the pixel of interest is weighed heavily while the surrounding pixels’ influence steadily wanes as we get further from the pixel. This blur, known as a Gaussian blur, places heavy importance on localization allowing areas with noise to have surrounding pixels help determine the final value of the pixel.
+The solution to the issue of noise is known as a bilateral filter. The bilateral filter aims to maintain the edges in a picture while also blurring out the noise that plagued the central differencing filter. Before introducing the filter, we must first introduce a Gaussian distribution and its application on a kernel. The distribution takes on the form of a bell where values at the extremities are less likely to occur while values near the center are more likely to occur. The drop-off and the width of the curve are parameterized by the value 𝝈. As for its use as a kernel, we can use the distribution to blur images where the pixel of interest (the center) is weighed heavily while the surrounding pixels’ influence steadily wanes as we get further from the pixel. This blur, known as a Gaussian blur, places heavy importance on localization allowing areas with noise to have surrounding pixels help determine the final value of the pixel. Therefore in the case where our kernel lands on a noisy pixel, the surrounding value are able to weigh into the pixel's calculation and drop the influence of the noisy picture.
 
 ![gaussian](https://github.com/user-attachments/assets/c176dedb-6454-4924-8671-5e0b8353baf4)
 
-> Figure 9: Gaussian filter as a kernel (white represents 1, black 0)
+> Figure 9: Gaussian filter as a kernel (white represents 1, black 0, which is the weight multiplied to the intensity to decide the final value of the pixel)
 
 However, with just the blur alone, we would also blur the edges. Therefore, we can add an extra factor that looks at the intensity of the surrounding pixels. Once again, we use a Gaussian distribution, however, this time in the intensity domain. We can finally come to the bilateral filter formula:
 
@@ -107,7 +107,7 @@ In this case, the intensity difference between Ip-Iq >> 0. For the sake of the a
 
 - Case 3: Noise
 
-In this case, it is simple, noise will be smoothed out by the Gaussian filter in the space domain.
+In this case, the noise, creates a false edge in creating a rapid intensity change. However, since this rapid intensity change is not consistent within the kernel, the summation in the intensity of the pixel within in the kernel will ultimately cause $G_{\sigma s} ~= 1$ and allow the gaussian blur to take effect
 
 ![bilateralapplied](https://github.com/user-attachments/assets/1c9bf5fb-851e-48cd-ab74-8736f81e974b)
 
