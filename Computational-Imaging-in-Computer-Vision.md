@@ -8,8 +8,6 @@ This is very important for real world situations such as cameras that only captu
 
 In signal processing, it plays a pivotal role to transform the raw pixels in image data to important visual information. Since Images are considered as 2D signals, convolution is a fundamental tool to combine two functions which is very important for edge detection, feature enhancement, and many other techniques in computational imaging for computer vision.
 
-![image](https://github.com/user-attachments/assets/740c610b-0ea6-429c-a417-509c60c1e1a6)
-
 This is extremely powerful if we use deconvolution to grab a blurry input image and perform a deconvolution operation to minimize the blur in pixels. Here is one example where signal processing is used to perform such an operation on the image. In the example below, this is a an image with blurred features and it is essentially through a de-convolved process to grab specific features albeit not being complete.
 
 ![image](https://github.com/user-attachments/assets/49d9c3c1-ea1f-496e-9b21-1c957c3416b3)
