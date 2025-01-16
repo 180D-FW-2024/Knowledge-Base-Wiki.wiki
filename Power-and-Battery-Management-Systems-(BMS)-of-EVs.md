@@ -21,7 +21,7 @@ The limited energy density of current lithium-ion batteries contributes to short
 
 Addressing these challenges—particularly improving SOC accuracy, thermal control, and cell balancing—will require advanced solutions. However, the cost and complexity of incorporating new technologies, such as high-precision sensors and adaptive algorithms, pose additional hurdles. Overcoming these limitations is essential to improving the reliability, efficiency, and adoption of EVs.
 
-#Future Advancements of BMS for EVs 
+# Future Advancements of BMS for EVs 
 
 Some methods to improve the Automotive BMS are to further improve the accuracy of SOC estimation, and the influence of temperature
 and SOH on SOC estimation must be considered. To achieve this, there is a need to develop accurate and adaptive algorithms for precisely estimating the State of Charge (SOC), State of Health (SOH), and State of Power (SOP). Another method to optimize automotive BMS would be to incorporate artificial intelligence (AI) and machine learning algorithms for predictive maintenance and performance optimization. The advancement of Battery Management Systems (BMS) has become a widely discussed and rapidly growing area of focus all around the world. There is a significant increase in demand for electric vehicles, leading to a greater push for better battery performance, safety, and longevity.
