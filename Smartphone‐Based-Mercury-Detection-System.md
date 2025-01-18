@@ -11,6 +11,11 @@ Furthermore, mercury's impact on the environment is profound, affecting aquatic 
 <img width="360" alt="Screenshot 2024-11-08 at 6 46 48 PM" src="https://github.com/user-attachments/assets/d4f5e170-0efd-4ca2-857f-fefbaa774c35">
 
 
+## Contextual Challenges and Emergence of Smartphone-Based Sensing
+
+Detecting mercury often relies on advanced laboratory methods, which are difficult to use in areas with limited resources, although they are highly accurate; they require complex sample preparation, costly instrumentation, and skilled people. These problems get worse in remote places that lack consistent power supply, specialized equipment, and the financial resources to support traditional lab setups. Recognizing these challenges, researchers have increasingly tended to use smartphones for detecting contaminants. Smartphones offer built-in cameras, computing power, and internet access, which makes it easier to analyze samples and share data. By linking colorimetric assays (color-based tests) with smartphone cameras, users can rapidly detect mercury levels on-site with only basic training. This portable and low-cost approach could lower the gap between precise lab methods and practical field testing, and makes it much faster and wider monitoring of mercury pollution.
+
+
 
 # New Mercury Detection System
 
