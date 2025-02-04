@@ -23,10 +23,25 @@ Google’s cloud service offers similar services as Azure for secure computing w
 This provides a general step-by-step tutorial.
 * ["Rapid Hardware Prototyping: Connect Your Raspberry Pi to Google Cloud IoT"](https://lembergsolutions.com/blog/rapid-hardware-prototyping-connect-your-raspberry-pi-google-cloud-iot)
 In addition to a step-by-step tutorial, it offers additional Internet of Things case studies of what the author has done with raspberry pi and cloud computing.
-* ![Cloud Computing Architecture](https://images.spiceworks.com/wp-content/uploads/2021/07/09134159/38-3-e1715636964776.png)[“Use Google Cloud Vision On the Raspberry Pi and GoPiGo"](https://www.dexterindustries.com/howto/use-google-cloud-vision-on-the-raspberry-pi/)
+* ![Cloud Computing Architecture](https://images.spiceworks.com/wp-content/uploads/2021/07/09134159/38-3-e1715636964776.png)
+
+[“Use Google Cloud Vision On the Raspberry Pi and GoPiGo"](https://www.dexterindustries.com/howto/use-google-cloud-vision-on-the-raspberry-pi/)
 This provides a tutorial with an emphasis on Google’s Cloud Vision API.
 
+# Cloud Service Models
+Cloud computing has fundamentally reshaped the way businesses approach IT infrastructure by providing a wide range of different service models. These models—Infrastructure as a Service (IaaS), Platform as a Service (PaaS), Software as a Service (SaaS), and Function as a Service (FaaS)—each provide a different level of control and convenience to fit the needs of each individual company. Essentially, they all companies to choose how much of their technology stack is controlled by themselves, and how much is handled by the cloud providers.
 
+## Infrastructure as a Service (IaaS)
+IaaS is the fundamental level of cloud services, offering virtualized computing resources over the internet. Using the IaaS model, the provider supplies the essential computing infrastructure such as virtual machines, storage, and networking, and then users configure these components themselves. This gives users a high level of control and flexibility, which allows them to manage their own operating systems and applications. This makes it ideal when a high level of customization is required such as migrating an existing application to the cloud. However, it also means that the user is responsible for system updates, security patches, and system maintenance. Which requires a high level of knowledge and skill in cloud computing and software development. Some examples of IaaS are: Amazon EC2, Azure Virtual Machines, and Google Compute Engine.
+
+## Platform as a Service (PaaS)
+PaaS builds upon IaaS by providing a complete development and deployment platform. This includes not only the infrastructure but also the operating systems and development frameworks, provided and managed by the cloud provider. This offers users a moderate level of control and allows the engineers using the service to focus primarily on coding and application logic, while the cloud provider handles the underlying infrastructure. PaaS often comes with built-in tools for development, testing, and deployment, which can help streamline the development process. The major limitation of this option is that users are limited by the provider's environment and tooling. Some examples of PaaS are Azure App Service, Google App Engine, and AWS Elastic Beanstalk. 
+
+## Software as a Service (SaaS)
+SaaS delivers complete, ready-to-use applications over the internet. In this model, the cloud provider manages everything from underlying infrastructure to application software. Users simply access the service using a web browser or client application. This service maximizes convenience and gets rid of the need to have an engineering background or team. SaaS is therefore ideal for generalized business functions where almost zero customization is required. Some examples of SaaS are Google Workspace, Salesforce, and Microsoft 365.
+
+## Function as a Service (FaaS)
+FaaS works much different than any of the previously mentioned services. It allows engineers to execute discrete pieces of code, called functions, in response to specific events such as HTTP requests or file uploads. This model abstracts away all server management, automatically handling scaling and resource allocation. This makes the service ideal for decomposing applications into small, manageable, and independently scalable functions. FaaS is well suited for real-time data processing and IoT applications. Some examples of FaaS are AWS Lambda, Azure Functions, and Google Cloud Functions.
 
 
 
@@ -44,3 +59,5 @@ References
 * [Connect Raspberry Pi to Azure IoT Hub](https://learn.microsoft.com/en-us/azure/iot-hub/raspberry-pi-get-started)
 * [Build Applications with Azure](https://azure.microsoft.com/en-us/resources/developers/)
 * [Cloud Computing](https://en.wikipedia.org/wiki/Cloud_computing#:~:text=The%20main%20enabling%20technology%20for,managed%20to%20perform%20computing%20tasks.)
+* [What are IaaS, PaaS, and SaaS?](https://www.ibm.com/think/topics/iaas-paas-saas)
+* [What are the different types of cloud computing?](https://cloud.google.com/discover/types-of-cloud-computing?hl=en)
