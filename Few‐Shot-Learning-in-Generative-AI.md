@@ -14,6 +14,16 @@ Few-shot learning is a concept in machine learning where machine learning models
 
 Few-shot learning can be extremely useful in situations where it is impractical or simply impossible to gather enough data for a machine learning model to undergo supervised training. Perhaps a technology is too new and there is hardly any data available talking about this technology as a whole, let alone about how it works—few-shot learning could help form a rudimentary machine learning model revolving around this new technology without having to wait for or create relevant ingestible data.
 
+# How does it work
+
+We can explore a few strategies with which we can generate models that train well on few examples.
+
+## Model Agnostic Meta Learning (MAML)
+In Model Agnostic Meta Learning, parameters (*theta*) are initially determined through a process of sampling tasks from a set of known tasks. There is a parameter update *theta'* done through normal gradient descent, and then an updated step where the overall parameters *theta* are updated based on how well *theta'* does for all tasks. This way, we sample relatively few tasks to do our training on, and arrive at a *theta* from which the model can easily be fine-tuned for a wide variety of tasks.
+
+## Transfer Learning
+In Transfer Learning, a pre-trained model can be prepared on a huge dataset and a variety of tasks, and can be brought in to provide the first layers in a final model. We can then use standard model training techniques to build our final layers based on our use case. This works well for NLP applications, and in fact our transferred layers can focus on finding specific features or patterns that might be useful to all tasks (ex. identifying eyes for different face detection models).
+
 # Few-Shot Learning in LLMs
 Few-shot learning has many applications in generative AI, with some of the most common being to properly format responses and ensure guidelines/scope are followed. Take, for example, a healthcare website chatbot that takes user queries as input and attempts to output relevant data to the user—it should remain professional and patient while outputting useful answers for users, no matter what the user might type as input. If the user poses an irrelevant command or asks a question that is out of scope, the chatbot should offer guidance to the user or diplomatically decline to answer. Luckily, this is all behavior that can be trained through few-shot learning; the LLM may be fed an example input where a user is asking the chatbot to add 2+2, which is obviously out of scope for a healthcare chatbot, alongside an example output declaring that such a question is out of scope. This example is illustrated below using OpenAI API formatting.
 ```
@@ -87,6 +97,10 @@ While the first generation provides an accurate answer, the output is not format
 Especially with the rapid growth of generative AI and the increasing use of LLMs in commercial applications, few-shot learning is a very useful tool to understand; just as an employee may be trained to follow behavioral guidelines and abide by company policies, so too can generative AI. Accordingly, few-shot learning, likely in conjunction with other machine learning techniques, may even be the way forward for generative AI to sound more and more human. Until then, however, few-shot learning remains a good tool to rein in otherwise unwieldy LLMs for commercial use.
 
 # References
+https://www.datacamp.com/blog/what-is-few-shot-learning
+
+https://www.datacamp.com/tutorial/transfer-learning
+
 https://www.ibm.com/topics/few-shot-learning#:~:text=IBM-,What%20is%20few%2Dshot%20learning%3F,suitable%20training%20data%20is%20scarce.
 
 https://interface.media/blog/2024/03/06/big-data-isnt-big-enough-to-train-generative-ai/#:~:text=%E2%80%9CThe%20development%20and%20effectiveness%20of,billion%20words%E2%80%94to%20train%20ChatGPT.
