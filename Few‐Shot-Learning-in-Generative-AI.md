@@ -96,13 +96,20 @@ This function's output was: `[Apple]`
 
 While the first generation provides an accurate answer, the output is not formatted in any particular way since the LLM has no few-shot learning examples to base the output off. In contrast, the second generation follows the format provided by the few-shot learning examples, encasing the output word with brackets and capitalizing the first letter. Few-shot learning, in cases like this, can ensure uniformity and structure in an LLM's outputs.
 
-# Multimodal Models and Few-Shot Learning
+# Research in New Applications
+
+## Multimodal Models and Few-Shot Learning
 *Multimodal* models combine input of several different types (ex. vision, speech, text) to generate an output, for example classifying images of dogs by a prompt "classify these dogs by breed". Researchers at Amazon found that using LLMs adapted to few shot learning, and using a computer vision model to feed it input, allowed a multimodal model to effectively classify new images that it might not have seen before. The vision model was able to generate data describing the images (semantic embeddings), so the LLM was able to effectively make classifications with conventional few-shot learning methods. This ongoing research might apply to many computer vision tasks with limited available training data, for example identifying rare events seen by autonomous vehicles.
+
+## Retrieval Models and Few-Shot Learning
+*Retrieval Augmented Generation*, or *RAG* models, are used to answer questions given a large context database. These have a wide variety of applications including informational chatbots, handling internal documents, and coding assistants. A team of researchers were able to train a RAG model designed to perform effectively on common question and answers (given a database of articles) with as few as 64 examples using up to 50x less compute than previous methods. Few-shot learning could be used to allow RAG models to quickly adapt to new databases, contributing to a one-size-fits-all RAG solution that can adapt to information text of many different forms.
 
 # Conclusion
 Especially with the rapid growth of generative AI and the increasing use of LLMs in commercial applications, few-shot learning is a very useful tool to understand; just as an employee may be trained to follow behavioral guidelines and abide by company policies, so too can generative AI. Accordingly, few-shot learning, likely in conjunction with other machine learning techniques, may even be the way forward for generative AI to sound more and more human. Until then, however, few-shot learning remains a good tool to rein in otherwise unwieldy LLMs for commercial use.
 
 # References
+https://storage.prod.researchhub.com/uploads/papers/2022/08/12/2208.03299v1.pdf
+
 https://www.amazon.science/publications/how-do-multimodal-llms-really-fare-in-classical-vision-few-shot-challenges-a-deep-dive
 
 https://www.sciencedirect.com/science/article/abs/pii/S0031320323000821
