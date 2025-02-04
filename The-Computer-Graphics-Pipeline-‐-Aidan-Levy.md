@@ -102,7 +102,7 @@ Specular lighting mimics the bright, shiny reflections on the surfaces of shiny 
 It is modeled by reflecting the vector from the light to the surface across the normal of the triangle, then taking the dot product of that against the vector to the camera. This means that a camera being in the path of reflection from a light will see a brighter light.
 
 ## Shading
-#The Need for Shading
+# The Need for Shading
 As mentioned before, the preceding description of the computer graphics pipeline is missing a large and critical step towards actually drawing shapes on a screen. The above steps can transform and place a model into world space, transform it into where it should be on the screen, remove unnecessary edges, and even figure out the colors that a vertex should be. What is missing, however, is the details of how to figure out exactly what color a pixel should be based on where in the shape it is.
 
 ### Flat Shading
@@ -126,6 +126,8 @@ Phong shading is one of the most common shading techniques, used for simplicity 
 Gouraud shading is a very similar shading technique to Phong shading. The key difference is that in Gouraud shading, the colors are calculated using the above lighting calculations at each vertex, and then the colors themselves are interpolated across each face. This leads to a faster computation as the lighting equations don’t need to be run on every pixel. It does, however, lead to some issues. For example, specular lighting highlights like the one in the previous comparison image are just calculated at the vertex and then linearly interpolated, leading to a smoother edge on the highlight than would be present in reality.
 
 ![unnamed](https://github.com/user-attachments/assets/af7e90e0-5f37-44e9-bd79-cb9ae8df6215)
+
+
 
 
 # Sources
