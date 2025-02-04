@@ -167,3 +167,9 @@ Machine learning’s role in graphics is poised to grow even further. Future dev
 
 [https://clara.io/img/pub/amb_diff_spec.png](https://clara.io/img/pub/amb_diff_spec.png)
 
+[https://www.nvidia.com/en-us/geforce/technologies/dlss/]
+[https://www.amd.com/en/products/graphics/technologies/fidelityfx/super-resolution.html]
+[https://www.nvidia.com/en-us/geforce/rtx/]
+[https://openaccess.thecvf.com/content_ECCVW_2018/papers/11133/Wang_ESRGAN_Enhanced_Super-Resolution_Generative_Adversarial_Networks_ECCVW_2018_paper.pdf]
+
+
