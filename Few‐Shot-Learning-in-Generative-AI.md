@@ -96,10 +96,15 @@ This function's output was: `[Apple]`
 
 While the first generation provides an accurate answer, the output is not formatted in any particular way since the LLM has no few-shot learning examples to base the output off. In contrast, the second generation follows the format provided by the few-shot learning examples, encasing the output word with brackets and capitalizing the first letter. Few-shot learning, in cases like this, can ensure uniformity and structure in an LLM's outputs.
 
+# Multimodal Models and Few-Shot Learning
+*Multimodal* models combine input of several different types (ex. vision, speech, text) to generate an output, for example classifying images of dogs by a prompt "classify these dogs by breed". Researchers at Amazon found that using LLMs adapted to few shot learning, and using a computer vision model to feed it input, allowed a multimodal model to effectively classify new images that it might not have seen before. The vision model was able to generate data describing the images (semantic embeddings), so the LLM was able to effectively make classifications with conventional few-shot learning methods. This ongoing research might apply to many computer vision tasks with limited available training data, for example identifying rare events seen by autonomous vehicles.
+
 # Conclusion
 Especially with the rapid growth of generative AI and the increasing use of LLMs in commercial applications, few-shot learning is a very useful tool to understand; just as an employee may be trained to follow behavioral guidelines and abide by company policies, so too can generative AI. Accordingly, few-shot learning, likely in conjunction with other machine learning techniques, may even be the way forward for generative AI to sound more and more human. Until then, however, few-shot learning remains a good tool to rein in otherwise unwieldy LLMs for commercial use.
 
 # References
+https://www.amazon.science/publications/how-do-multimodal-llms-really-fare-in-classical-vision-few-shot-challenges-a-deep-dive
+
 https://www.sciencedirect.com/science/article/abs/pii/S0031320323000821
 
 https://www.datacamp.com/blog/what-is-few-shot-learning
