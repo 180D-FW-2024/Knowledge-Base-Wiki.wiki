@@ -38,6 +38,7 @@ Companies such as Rockset (recently acquired by OpenAI), Snowflake, Databricks, 
 
 Due to the rapid emergence of antibiotic-resistant bacteria, there is a newfound need to consistently find and discover new antibiotics. In [this](https://www.sciencedirect.com/science/article/pii/S0092867420301021?ref=assemblyai.com) article, the methods in which new antibiotics are discovered are revolutionary. A series of researchers trained a specific GNN to predict certain molecules that might aid in preventing a specific input bacteria. The abstract structure of the GNN proposes unconventional molecules that might be useful in reducing the impact of invasive bacteria. Since many of these proposed molecules are unique and never before synthesized, extensive testing of these new antibiotics must be thoroughly tested before being approved for diagnosis and usage. Nevertheless, the research is incredibly interesting and remarkable.
 
+![Screenshot 2025-02-03 at 5 48 31 PM](https://github.com/user-attachments/assets/6243c2fb-6d3e-460b-9ddf-0dc095dbd8d0)
 
 [Into the math: Compare & Contrast]
 
@@ -49,6 +50,7 @@ When the graph structure is inherently sparse (close to the minimum number of ed
 
 GNNs make use of inherent symmetries (commonly referred to as invariances under function transformations) of the underlying graph structure of the data to improve training and testing. The goal is to process the graph independent of the given node ordering – isomorphisms of the graph structure should be treated the same way under the model & architecture. Applying permutations of the relationships between the data shouldn’t affect the output in any way, even if these permutations are applied before or after the model’s functions.
 
+![Screenshot 2025-02-03 at 5 48 52 PM](https://github.com/user-attachments/assets/bcacc6de-d19d-4765-aba1-7449d26d4423)
 
 [GNN Architectures & Algorithms]
 
@@ -56,6 +58,7 @@ The general framework for Graph Attention Networks (GATs) is shown above. Rating
 
 
 
+![Screenshot 2025-02-03 at 5 49 08 PM](https://github.com/user-attachments/assets/b751482f-bc3e-4b47-ac7a-7146cbe94ca0)
 
 
 
@@ -64,9 +67,11 @@ The general framework for Graph Attention Networks (GATs) is shown above. Rating
 Many times, increasing the attention mechanisms in GNNs just lead to increasing the complexity of the model unnecessarily. Due to the unbalanced and heavy weighted attention to neighbor nodes, the generated embeddings for a particular node in the graph may be much different than the nodes originally generated embeddings. Due to this, the idea of neighbor selection in these relational GNN architectures is absolutely essential. The above is a “User-Item” bipartite graph. This is used to balance the weights in between nodes in an efficient and fair manner, so some nodes are denoted as user nodes and the other nodes present in the graph are considered to be item nodes. To weight the user-item-user path, we ensure that items that are used more often by users are weighted respectively. This corresponds to distributing attention between nodes more evenly.  
 
 
+![Screenshot 2025-02-03 at 5 49 22 PM](https://github.com/user-attachments/assets/4a7040e9-d446-4e4b-9847-033e2090f95f)
 
 A rating system is then constructed for user interactions with items. Aggregators and updaters are typically used for updating token embeddings in this type of architecture. 
  
+![Screenshot 2025-02-03 at 5 49 34 PM](https://github.com/user-attachments/assets/8f830cbb-3491-4968-8e59-acecc36f10a4)
 
 Above seen is the scoring function that is commonly used for weighting the item and user nodes during training. 
 
