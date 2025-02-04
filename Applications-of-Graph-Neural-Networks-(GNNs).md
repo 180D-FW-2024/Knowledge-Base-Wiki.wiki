@@ -8,6 +8,7 @@ Anthony Guerrera
 
 [Overview]
 
+
 	Graph Neural Networks (GNNs) present an exciting new framework for predicting insightful information on multi-dimensional data. Many of the traditional speech recognition, text generation, and language & image processing architectures (traditional neural network architectures) that are widely used across industry and in research today perform remarkably well due to the encoding, serialization, & tokenization of euclidean data. What does this mean? Text, for instance, can be represented as a one-dimensional sequence of characters. This simplification of input data leads to straightforward ways to train and test. However, researchers have been recently thinking about many different types of problems having to do with data that doesn’t necessarily fit this criteria.
 
 Non-Euclidean data sources (such as relationships between people, > than 2D hierarchical information, 3D objects, and overall data where relationships aren’t defined in a singular plane) are everywhere. Customer sales, user sessions & product use, and biological data are a few more examples. The trouble with training and predicting models in higher dimensions is due to the fact that as the number of dimensions of the input grows, the number of samples needed to approximate a model for the data grows exponentially (classically known as the curse of dimensionality). This means that it could take years to compute the result of a relatively simple task, which is why optimizing this process is a big area of interest for researchers today.
