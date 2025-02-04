@@ -102,7 +102,7 @@ Specular lighting mimics the bright, shiny reflections on the surfaces of shiny 
 It is modeled by reflecting the vector from the light to the surface across the normal of the triangle, then taking the dot product of that against the vector to the camera. This means that a camera being in the path of reflection from a light will see a brighter light.
 
 ## Shading
-# The Need for Shading
+### The Need for Shading
 As mentioned before, the preceding description of the computer graphics pipeline is missing a large and critical step towards actually drawing shapes on a screen. The above steps can transform and place a model into world space, transform it into where it should be on the screen, remove unnecessary edges, and even figure out the colors that a vertex should be. What is missing, however, is the details of how to figure out exactly what color a pixel should be based on where in the shape it is.
 
 ### Flat Shading
@@ -127,6 +127,22 @@ Gouraud shading is a very similar shading technique to Phong shading. The key di
 
 ![unnamed](https://github.com/user-attachments/assets/af7e90e0-5f37-44e9-bd79-cb9ae8df6215)
 
+## Machine Learning in Graphics
+
+The role of machine learning (ML) in computer graphics has been expanding rapidly, transforming traditional rendering techniques by improving performance and visual fidelity. In recent years, AI-driven solutions such as NVIDIA’s Deep Learning Super Sampling (DLSS), AMD’s FidelityFX Super Resolution (FSR), and AI-assisted texture upscaling have significantly altered the landscape of real-time rendering. These technologies leverage deep learning models to reconstruct high-resolution images from lower-resolution inputs, offering significant performance boosts while maintaining or even enhancing visual quality.
+
+### NVIDIA DLSS: AI-Powered Super Sampling
+
+NVIDIA DLSS (Deep Learning Super Sampling) is a neural network-based upscaling technology designed to improve frame rates without sacrificing image quality. First introduced with NVIDIA’s RTX graphics cards, DLSS utilizes dedicated AI processors, called Tensor Cores, to predict and generate high-resolution images based on a low-resolution render. DLSS works by training a convolutional neural network on a vast dataset of high-quality images and their corresponding low-resolution counterparts. This allows the model to learn patterns and details that help reconstruct finer elements when upscaling lower-resolution inputs. Unlike traditional upscaling methods, which rely on basic interpolation techniques, DLSS uses temporal and spatial data from previous frames to produce sharper and more accurate visuals while reducing aliasing and artifacts. Over multiple iterations, DLSS has improved significantly. Early versions introduced some blurriness and artifacts, but newer iterations like DLSS 3 incorporate frame generation, which not only upscales images but also predicts entirely new frames using AI, effectively doubling frame rates in certain scenarios. This makes it an essential technology for demanding applications such as high-frame-rate gaming and real-time rendering in virtual reality (VR).
+
+### AMD FSR: Open-Source AI Upscaling
+AMD’s FidelityFX Super Resolution (FSR) is a competing upscaling technology that aims to boost performance while maintaining image clarity. Unlike DLSS, which requires dedicated AI hardware, FSR is designed to work across a wide range of GPUs, including older and non-RTX cards, by relying on a combination of spatial upscaling and sharpening algorithms. FSR 1.0, the first iteration, used a spatial upscaling technique that applied contrast-adaptive sharpening to enhance details after upscaling a lower-resolution render. While effective, it lacked the temporal stability of DLSS. FSR 2.0 and later versions improved upon this by incorporating temporal anti-aliasing (TAA), allowing for better detail reconstruction and reduced ghosting artifacts.FSR has gained popularity due to its open-source nature and cross-platform compatibility. It enables developers to implement upscaling solutions without requiring proprietary hardware, making it a widely accessible alternative to DLSS.
+
+### AI-Assisted Texture Upscaling
+Another significant application of machine learning in graphics is AI-assisted texture upscaling. Traditional methods of enhancing texture resolution, such as bicubic interpolation, often produce blurry or pixelated results when increasing the size of low-resolution textures. AI-driven upscaling, however, leverages deep learning models trained on high-quality textures to infer missing details and enhance textures with remarkable clarity.Techniques such as ESRGAN (Enhanced Super-Resolution Generative Adversarial Network) have been widely adopted for texture enhancement in both modern and retro gaming. This allows older games to receive high-resolution texture packs without requiring artists to manually recreate assets. AI-assisted texture upscaling is also used in real-time applications, where lower-resolution textures can be dynamically enhanced to save memory bandwidth while maintaining high visual fidelity.
+
+### The Future of AI in Graphics
+Machine learning’s role in graphics is poised to grow even further. Future developments could bring more efficient real-time rendering techniques, improved denoising for ray tracing, and even AI-generated assets that reduce development time for game designers. As AI models become more sophisticated and hardware continues to evolve, AI-driven graphics enhancements will likely play a central role in achieving photorealistic rendering with minimal computational overhead. By integrating AI into the graphics pipeline, developers can push the boundaries of real-time rendering, making high-quality visuals accessible even on lower-end hardware. With technologies like DLSS, FSR, and AI-assisted upscaling leading the charge, the future of computer graphics is set to be faster, more efficient, and visually stunning.
 
 
 
