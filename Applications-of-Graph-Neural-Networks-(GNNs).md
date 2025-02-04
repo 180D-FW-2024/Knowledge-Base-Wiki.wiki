@@ -1,13 +1,12 @@
 Revised 180DA/DW Wiki Article Report
 
-
+[]
 Applications of Graph Neural Networks (GNNs) in Academic Research & Silicon Valley Startups
 
 Anthony Guerrera
 
 
 [Overview]
-
 
 	Graph Neural Networks (GNNs) present an exciting new framework for predicting insightful information on multi-dimensional data. Many of the traditional speech recognition, text generation, and language & image processing architectures (traditional neural network architectures) that are widely used across industry and in research today perform remarkably well due to the encoding, serialization, & tokenization of euclidean data. What does this mean? Text, for instance, can be represented as a one-dimensional sequence of characters. This simplification of input data leads to straightforward ways to train and test. However, researchers have been recently thinking about many different types of problems having to do with data that doesn’t necessarily fit this criteria.
 
