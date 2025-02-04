@@ -24,6 +24,9 @@ In Model Agnostic Meta Learning, parameters (*theta*) are initially determined t
 ## Transfer Learning
 In Transfer Learning, a pre-trained model can be prepared on a huge dataset and a variety of tasks, and can be brought in to provide the first layers in a final model. We can then use standard model training techniques to build our final layers based on our use case. This works well for NLP applications, and in fact our transferred layers can focus on finding specific features or patterns that might be useful to all tasks (ex. identifying eyes for different face detection models).
 
+## Metric Learning
+In Metric Learning, a model can be trained to determine a *distance* representing the similarity between any two data points. This means that for new data, the same distance calculation can be made to identify similar data points already seen in the training set. For example, if a model is good at determining similarity between breeds of dogs, it might be better at determining breeds of horses based on relatively few images, if it knows what to look for.
+
 # Few-Shot Learning in LLMs
 Few-shot learning has many applications in generative AI, with some of the most common being to properly format responses and ensure guidelines/scope are followed. Take, for example, a healthcare website chatbot that takes user queries as input and attempts to output relevant data to the user—it should remain professional and patient while outputting useful answers for users, no matter what the user might type as input. If the user poses an irrelevant command or asks a question that is out of scope, the chatbot should offer guidance to the user or diplomatically decline to answer. Luckily, this is all behavior that can be trained through few-shot learning; the LLM may be fed an example input where a user is asking the chatbot to add 2+2, which is obviously out of scope for a healthcare chatbot, alongside an example output declaring that such a question is out of scope. This example is illustrated below using OpenAI API formatting.
 ```
@@ -97,6 +100,8 @@ While the first generation provides an accurate answer, the output is not format
 Especially with the rapid growth of generative AI and the increasing use of LLMs in commercial applications, few-shot learning is a very useful tool to understand; just as an employee may be trained to follow behavioral guidelines and abide by company policies, so too can generative AI. Accordingly, few-shot learning, likely in conjunction with other machine learning techniques, may even be the way forward for generative AI to sound more and more human. Until then, however, few-shot learning remains a good tool to rein in otherwise unwieldy LLMs for commercial use.
 
 # References
+https://www.sciencedirect.com/science/article/abs/pii/S0031320323000821
+
 https://www.datacamp.com/blog/what-is-few-shot-learning
 
 https://www.datacamp.com/tutorial/transfer-learning
