@@ -167,8 +167,8 @@ Machine learning’s role in graphics is poised to grow even further. Future dev
 
 [https://clara.io/img/pub/amb_diff_spec.png](https://clara.io/img/pub/amb_diff_spec.png)
 
-[https://www.nvidia.com/en-us/geforce/technologies/dlss/]
-(https://www.nvidia.com/en-us/geforce/technologies/dlss/)
+
+https://www.nvidia.com/en-us/geforce/technologies/dlss/
 
 [https://www.amd.com/en/products/graphics/technologies/fidelityfx/super-resolution.html]
 (https://www.amd.com/en/products/graphics/technologies/fidelityfx/super-resolution.html)
