@@ -1,6 +1,7 @@
 # The Computer Graphics Pipeline
 ### Written by Aidan Levy
-### Word Count: 2381
+### Extended by Marshall S. Bennett
+### Word Count: 3072
 
 ## Overview
 Computer graphics is the technology behind generating any sort of image, 2d or 3d, on a computer screen. It is both one of the most researched and optimized areas of modern desktop computers, as well as one of the most computationally heavy tasks a modern computer has to tackle. The 3d computer graphics pipeline is the process in which a list of models, information about their appearance, and the position are used to generate a 2d image to be displayed as pixels on a computer screen. 
