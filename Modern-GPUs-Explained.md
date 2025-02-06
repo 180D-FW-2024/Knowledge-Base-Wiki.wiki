@@ -5,7 +5,7 @@ The *Graphics Processing Unit* (*GPU*) is a hardware component with growing rele
 
 We likely have all heard of a *Central Processing Unit* (*CPU*) before, which is designed to handle the vast majority of common computations tasks done by everyday computers and phones. Classically, individual CPUs operate on a *Single Instruction Single Data (SISD)* design, where each instruction operates on one set of data. 
 
-Meanwhile, the GPU is designed to handle a certain variety calculations with high amounts of parallelism and low demand for latency, producing high throughput in these situations at the cost of turnaround time.
+Meanwhile, the GPU is designed to handle a certain variety calculations with high amounts of parallelism and low demand for latency, producing high throughput in these situations at the cost of turnaround time. More tangibly, in applications ranging from AI to loading frames in games, the same instruction is used with different pieces of data to finish a task. For training AI models, the same instruction is used to multiply matrices with different weights and biases to update a neuron. Similarly, to render frames and generate worlds in video games, the same instruction will be used to calculate the position and rotation of multiple object, each having their own set of values, on various coordinate scales. 
 
 ![gpuvscpu.png](https://github.com/user-attachments/assets/0d809411-f107-4b16-9c85-e9518ae20eca)
 
@@ -36,13 +36,6 @@ All threads also have shared memory in an L1 cache, allowing for divergence and 
 | Synchronization each step | Defined synchronization points |
 
 
-## Programming for GPUs
-
-*Computer Unified Architecture* (*CUDA*) is a software platform for allowing user-written programs to take full advantage of specialized GPU hardware on Nvidia chips, specifically designed for programs in C/C++.
-- **Threads**: CUDA allows code to be broken up into a large number of *threads*, designed to run in parallel on separate GPU cores. 
-- **Kernel Functions**: *Kernel Functions* are special CUDA functions that define the computation to be performed on the GPU. 
-- **Blocks**: Programs written with CUDA can make use of shared memory between threads in a *block*, as well as global and local memory.
-
 ## Modern Example: GA102 Architecture
 
 As an architectural example, we can look at an Nvidia chip released in 2020. Nvidia's GeForce RTX 3090, 3080, 3090ti, 3080ti series cards all rely on the GA102 chip. Interestingly enough, while the whole series has different price points and performance results, they all use the same model of chip, with different numbers of defects during the manufacturing process determining the final card series.
@@ -65,6 +58,40 @@ In the bottom section, we can see 2 **L2 Cache** units with only 6 MB of capacit
 The chip as a whole has discrete sections designed for graphics tasks, floating point arithmetic, as well as matrix multiplication. Each task can be handled by a separate specialized core:
 - *Tensor cores* are optimized for large matrix multiplication and addition operations for machine learning applications
 - *Ray-tracing cores* are used for graphics rendering for animation or video games.
+
+## Programming for GPUs
+
+*Computer Unified Architecture* (*CUDA*) is a software platform for allowing user-written programs to take full advantage of specialized GPU hardware on Nvidia chips, specifically designed for programs in C/C++.
+- **Threads**: CUDA allows code to be broken up into a large number of *threads*, designed to run in parallel on separate GPU cores. 
+- **Kernel Functions**: *Kernel Functions* are special CUDA functions that define the computation to be performed on the GPU. 
+- **Blocks**: Programs written with CUDA can make use of shared memory between threads in a *block*, as well as global and local memory.
+
+So what really happens when a GPU is given a task? Once a task is given and decoded into simple instructions, an instruction is given to a thread that will complete the task. Threads with the same instruction are then grouped into a group of size 32, known as a warp, which are then further grouped into what is known as a thread block. These thread blocks are then grouped and distributed by the *gigathread* engine which will map thread blocks to available streaming multiprocessors (SM in the diagram). These streaming multiprocessors, made of various cores (ray tracing cores, tensor cores, and cuda cores) will then compute the instructions and then sync its newly computed data with the rest of the system
+
+## Integrated Graphics
+In discussing modern graphics cards, the value of integrated graphics must not be undermined. Thus far, we have only talked about the ins and outs of dedicated graphics cards which are a separate piece of hardware that connects to the motherboard to handle intensive computations. Integrated graphic processing units (IGPUs) on the other hand, as implied by the name, are units that are either directly installed to the motherboard or, more commonly, come with the CPU. Unlike dedicated GPUS, integrated graphic cards don’t have dedicated VRAM and must share RAM with the CPU. While the distinction seems minor, at its core, VRAM, or Video Random Access Memory, carries the same purpose as RAM but is specialized to cache graphics data that could store information ranging from a frame in a scene to the framework of a neural network. RAM, on the other hand, is tailored towards general use, applications, and managing the operating system. Especially in the context of graphics generation, VRAM generally operates 4-5x faster than its counterpart, vital to the millions of computations made to render scenes. As a result, dedicated graphic cards ultimately perform better
+
+If this is the case, why are integrated graphics so important? Well, it is because not everyone needs such a powerful GPU. To the average user, video game frame rates, video editing render times, and training NN models aren’t at the forefront of what people require in their computers and, more commonly, their laptops. At most, the average consumer requires smooth navigation between tasks with their most “intensive” process being smooth video playback. These are all tasks IGPUs handle with ease. As a result, IGPUs are able to replace dedicated GPUs in most instances allowing for:
+- Less money spent on dedicated graphics => cheaper builds
+- Less transistors => less power and less heat => more battery efficient
+- Less space required for GPU and dedicated cooling => thinner, lighter, more transportable laptops
+
+<img src="https://github.com/user-attachments/assets/cb0b6720-859d-472f-a5f7-23196c577478" width="400">
+
+>Figure: Intel Gen 11 Processor Graphics high level layout
+
+| IGPU                      | Dedicated GPU                           |
+| ------------------------- | ------------------------------ |
+| Slower                | Faster               |
+| Shares RAM with CPU    | Dedicated VRAM          |
+| Designed for general use | Designed for computational intensive processes (ie gaming, training NN)|
+| More power efficient | Separate Unit and power Intensive        |
+| Cheaper| |
+| More power and space efficient| | 
+
+
+
+
 
 ## The Future of GPUs
 
@@ -97,3 +124,7 @@ Apple's *Neural Engine* technology has also been integrated into everything from
 - [Meta Orion - The Future Pulled Forward to Today (Creative Strategies, Ben Bajarin)](https://creativestrategies.com/meta-orion-the-future-pulled-forward-to-today/)
 - [Intro to Cloud TPU (Google)](https://cloud.google.com/tpu/docs/intro-to-tpu)
 - [Neural Processing Unit (IBM)](https://www.ibm.com/think/topics/neural-processing-unit)
+- https://www.youtube.com/watch?v=gYHvYdCgR5g&ab_channel=GamingScan
+- https://www.youtube.com/watch?v=SR8VrpvDrRI&ab_channel=Techquickie
+- https://www.asus.com/us/content/discrete-vs-integrated-laptop-gpu-which-one-to-choose/
+- https://cdrdv2-public.intel.com/686065/the-architecture-of-intel-processor-graphics-gen11-r1new.pdf
