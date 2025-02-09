@@ -102,7 +102,7 @@ $f(I_p-I_q) = 1$. Because of this, the Gaussian filter and the value of the pixe
 
 - Case 2: An edge occurs
 
-In this case, the intensity difference between Ip-Iq >> 0. For the sake of the argument, and to keep things simple, approaches ∞. As a result, e-∞ and the distribution returns $f(I_p-I_q)$ ≈ 0. Preventing the Gaussian filter from having effect on the pixel. The edge is maintained
+In this case, the intensity difference between I_p-I_q >> 0. For the sake of the argument, and to keep things simple, approaches ∞. As a result, e-∞ and the distribution returns $f(I_p-I_q)$ ≈ 0. Preventing the Gaussian filter from having effect on the pixel. The edge is maintained
 
 
 - Case 3: Noise
@@ -114,6 +114,56 @@ In this case, the noise, creates a false edge in creating a rapid intensity chan
 > Figure 12: Image with Gaussian filter and bilateral filter applied
 
 Once again, this filter may seem perfect; it solves our biggest issues: detects edges and filters out noise. However, the bilateral filter’s biggest drawback is its non-linear nature. Unlike the center differencing filter where a simple kernel could be applied to all pixels of the image, the bilateral filter essentially computes a kernel per pixel making it computationally expensive. And especially in the use of real-time applications, this can cause issues with heat, speed, and responsiveness. 
+
+
+## Advanced Edge Detection Methods
+
+### Canny Edge Detection
+One of the most popular and reliable ways to find edges in an image is the Canny Edge Detection. Developed by John F. Canny in 1986, it remains a standard method in computer vision due to its high accuracy and relatively strong noise immunity. Canny Edge Detection typically consists of several steps:
+
+Step 1. Convert to Grayscale (if needed)
+
+* Most edge detection methods, including Canny, operate on a single intensity channel rather than color channels. If your image is already grayscale, you can skip this step.
+
+Step 2. Noise Reduction with Gaussian Blur
+
+* The first critical step is to apply a Gaussian filter (blur) to smooth out high-frequency noise. By doing so, you can reduce the risk of tiny fluctuations being mistaken for edges. $I_{blur}(x,y)$ = $G_σ * I(x,y)$ where $(G_σ)$ is a Gaussian kernel parameterized by σ.
+
+Step 3. Compute Gradient Magnitude and Direction
+
+* Once the image is smoothed, compute horizontal $(G_x)$ and vertical $(G_y)$ intensity gradients. From these, calculate the overall gradient magnitude and gradient direction: Magnitude = $\sqrt{G_x^2 + G_y^2}$, Direction = $\tan^{-1}({G_y}/{G_x})$. Areas where the gradient is large are likely to be edges.
+
+Step 4. Non-maximum Suppression
+
+* To ensure edges appear thin (one pixel wide), each pixel’s gradient magnitude is compared with its neighbors along the gradient direction. If the pixel’s gradient is not a local maximum, it is suppressed and set to zero. This step sharpens the edge outlines.
+
+Step 5. Double Thresholding & Hysteresis
+
+* The final step uses two thresholds: a high threshold and a low threshold. Strong edge pixels exceed the high threshold and are accepted as edges. Weak edge pixels fall between the low and high thresholds. Through a connectivity analysis(known as hysteresis), these weak edges are classified as true edges if they are connected to any strong edge.
+
+<img width="662" alt="Screenshot 2025-02-08 at 8 50 05 PM" src="https://github.com/user-attachments/assets/a78d7729-20cb-4624-8c24-ef6b6317a830" />
+
+> Figure 13: Progression through the five steps of Canny Edge Detection
+
+
+Canny Edge Detection offers several advantages, including high accuracy, strong noise resistance, and effective edge connectivity. By applying Gaussian smoothing before gradient calculation, it reduces random noise, resulting in well-defined and clean edges. The hysteresis step further ensures that valid edges remain continuous, preventing them from being fragmented by minor intensity variations. Despite these benefits, this method can be relatively slower than simpler filters (like Sobel) because of its multi-step process, especially in real-time applications. However, with hardware acceleration (like GPU) or the use of optimized libraries (like OpenCV), it is often possible to achieve near-real-time performance for moderately sized images.
+
+
+### Laplacian of Gaussian (LoG)
+
+Laplacian of Gaussian (LoG) is another powerful edge detection method that combines Gaussian smoothing with the Laplacian operator (a second derivative), sometimes referred to as the Marr-Hildreth operator. The process can be summarized in three steps: 
+
+Step 1. Gaussian Blur to Reduce Noise
+* Before detecting edges, a Gaussian filter is applied to smooth out high-frequency noise. This is crucial because the Laplacian operator, being a second derivative, is very sensitive to rapid intensity changes, including noise.
+
+Step 2. Apply the Laplacian
+* The Laplacian($∇^2$) highlights areas of rapid intensity change by computing the second derivative of the image. In practice, you can convolve the image with a LoG kernel, which effectively merges both the Gaussian blur and Laplacian steps into a single operation.
+
+Step 3. Zero-crossing Detection
+* After applying LoG, edges are typically located where the response crosses zero. These zero-crossings usually indicate boundaries between objects or regions of different intensity.
+
+Laplacian of Gaussian (LoG) effectively combines smoothing and edge detection by using a Gaussian blur to reduce noise while the Laplacian pinpoints areas of rapid intensity transition, resulting in distinctive and thin boundaries through zero-crossing edges. Despite these advantages, LoG can be sensitive to noise because second-derivative methods may amplify certain noise patterns. Also, parameter selection, particularly the Gaussian sigma (σ), is important because a large σ can miss finer details but is more robust to noise, whereas a small σ detects finer edges but is more sensitive to noise. Overall, LoG is powerful for applications requiring precise edge localization, although it demands careful parameter tuning and can be more computationally expensive than basic gradient-based filters.
+
 
 ## Conclusion
 Edge detection has become an important feature in the field of computer vision. Being able to separate the difference between two objects within an image has vast uses outside of just object detection. 
@@ -144,6 +194,9 @@ https://www.researchgate.net/figure/Kernel-of-a-Prewitt-operator-and-b-Sobel-ope
 
 https://en.wikipedia.org/wiki/Convolution
 
+https://en.wikipedia.org/wiki/Canny_edge_detector
+
+https://en.wikipedia.org/wiki/Blob_detection
 
 
 
