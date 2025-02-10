@@ -10,6 +10,19 @@ Furthermore, mercury's impact on the environment is profound, affecting aquatic 
 
 <img width="360" alt="Screenshot 2024-11-08 at 6 46 48 PM" src="https://github.com/user-attachments/assets/d4f5e170-0efd-4ca2-857f-fefbaa774c35">
 
+## Basic Overview of Mercury Contamination and its Effects
+
+### How Does Mercury Reach Water?
+While it is potentially toxic and dangerous, mercury is actually a naturally occurring substance; volcano eruptions and other natural processes routinely emit stored mercury into Earth's atmosphere, where it may then be absorbed into bodies of water. Mercury can later leave these bodies of water through evaporation, which creates a cycle where mercury alternates between land, air, and water. For millions of years, this "mercury cycle" has prevented mercury from accumulating to dangerous levels in Earth's waters. 
+
+### Why is Mercury Contamination an Issue Now?
+Rapid industrialization in the past few centuries has thrown the previously mentioned mercury cycle off balance; apart from natural processes, mercury may also be emitted into the atmosphere through industrial processes like coal burning, waste incineration, and mining. The scale of industrial mercury emissions is such that a 2023 Harvard study found that total atmospheric mercury has increased sevenfold since the 16th century. This massive increase in atmospheric mercury has rapidly increased mercury levels in water, which in turn has significantly increased the risk of human mercury poisoning when eating fish (more on that in the next section) or drinking water in certain areas. Should industrial pollution continue as it has, more and more mercury will be released into the atmosphere and mercury levels in Earth's waters will continue to rise, affecting not only humans but also marine life.
+
+### What Happens to Mercury in the Ocean, and How Does it Affect Fish?
+Of the significant amounts of mercury in Earth's oceans, a large chunk is converted by bacteria into methylmercury through a process called methylation. Methylmercury makes up 95% of the mercury found in fish, and is extremely toxic to humans if not consumed in moderation. However, although mercury levels in the ocean are rising, small, non-predatory fish are still and will likely remain safe to eat without fear of mercury poisoning. They accumulate methylmercury both by absorbing it from seawater that passes through their gills and by eating plankton that have themselves accumulated mercury, but the volume of mercury they end up storing in their tissues is not nearly enough to cause humans harm. Eating too much mercury through fish is only truly a concern when considering predator species, with species near the top of the food chain having the most mercury. This is because any mercury stored within the tissue of a consumed fish gets transferred to the fish that consumed it, creating a pyramid where top predators store large amounts of mercury within their tissue. 
+
+As a result of this "mercury pyramid," even small increases to mercury levels in Earth's oceans can have a profound effect both on marine life and what fish are safe to eat, especially with regards to those fish near the top of the food chain. Mercury exposure has been found to weaken fish livers, hurt reproduction, alter behavior, or even kill fish—all of these results could have disastrous consequences on the ocean environment, and act as a motivator for more thorough testing of mercury levels in water as well as decreased mercury pollution from industrial plants.
+
 
 ## Contextual Challenges and Emergence of Smartphone-Based Sensing
 
@@ -104,3 +117,7 @@ In summary, this study introduced a cost-effective, smartphone-based mercury det
 ### References
 
 - https://pubs.acs.org/doi/10.1021/nn406571t
+- https://seas.harvard.edu/news/2023/11/human-emissions-increased-mercury-atmosphere-sevenfold
+- https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/2020-01/ard-28.pdf
+- https://www.usgs.gov/mission-areas/water-resources/science/mercury
+- https://dec.vermont.gov/sites/dec/files/wmp/SolidWaste/Documents/alittlebit.pdf
