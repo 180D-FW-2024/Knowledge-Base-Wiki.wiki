@@ -121,3 +121,4 @@ In summary, this study introduced a cost-effective, smartphone-based mercury det
 - https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/2020-01/ard-28.pdf
 - https://www.usgs.gov/mission-areas/water-resources/science/mercury
 - https://dec.vermont.gov/sites/dec/files/wmp/SolidWaste/Documents/alittlebit.pdf
+- https://link.springer.com/article/10.1007/s00128-019-02593-2
