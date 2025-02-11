@@ -94,12 +94,21 @@ Suppose an error occurs during transmission, and the receiver gets 1110011 inste
 * False Positives: Error detection systems may occasionally misidentify errors, triggering unnecessary data retransmissions and adding to network congestion
 * Restricted Error Correction: While error detection can pinpoint errors, it does not fix them. The recipient must request a retransmission from the sender, causing potential delays and further network strain
 
+# Future of Error Detection
+## Machine Learning and Artificial Intelligence
+As ChatGPT and Deepseek make large strides, it opens up the possibilities of integrating AI with error detection techniques. By training AI Models with enormous amounts of data, it may be possible to identify pattens that can indicate errors in data transmission. Through this new manner of detection, the models can automatically detect and correct errors, which eliminates the need for manual fixing. As a matter of fact, according to this blog from Faster Capital, researchers have already been able to provide a proof of this concept in DNA sequencing. While this does sound great on paper, it may only be worth AI's intensive operations for very specific use-cases, like satellite communication, where there is a lot of downtime between transmissions.
+
+## Quantum Error Detection
+Quantum Computing can perform complex computations exponentially faster than regular computers. As a result, they encounter more errors. This presents new opportunities & challenges for error detection methods. There are preliminary research into this, such as the startup Error Corp, whose mission is to pioneer "new approach to detect and correct quantum errors more efficiently, promising to reduce the number of qubits required for quantum error correction drastically" (Wolba 3). According to Error Corp's founder, this company has the "potential to propel quantum computing beyond its current limitations and address some of the most challenging problems in science and technology" (3). In addition to Error Corp, Google has also taken strides in this space with their Google Research group called [Willow](https://research.google/blog/making-quantum-error-correction-work/), who has a similar aim as Error Corp to improve quantum computing's efficiency through error correction. According to the Willow article, they have achieved stable progress, growing the size of their qubits from 3x3 to 7x7, substantially dropping the logical error probability, and increasing the lifespan for the qubits by 24 times from its first emergence.
+
 # References
 https://en.wikipedia.org/wiki/Parity_bit
 https://www.geeksforgeeks.org/error-detection-code-checksum/
 https://en.wikipedia.org/wiki/Cyclic_redundancy_check
 https://www.youtube.com/watch?v=X8jsijhllIA
 https://www.geeksforgeeks.org/hamming-code-in-computer-network/
-
+https://research.google/blog/making-quantum-error-correction-work/
+https://fastercapital.com/topics/future-developments-in-error-detection-techniques.html
+https://www.future-of-computing.com/error-corp-shaping-the-future-of-error-control-for-quantum-computers/
 
 
