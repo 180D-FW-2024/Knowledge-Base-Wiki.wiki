@@ -70,6 +70,45 @@ Of the popular LPWANs, SigFox offers the most range and power efficiency, at the
 
 With a 1% duty cycle restriction for fairness and traffic regulation, devices can use the channel for at most 36 seconds per hour, or 6 messages per hour [4]. Because uplink transmission cannot always be acknowledged, devices broadcast a message 3 times via different frequency channels to ensure transmission reliability [2].
 
+
+# Exploring LPWAN Supported Hardware
+
+While LPWAN offers many advantages, particularly for IoT, it does require specific hardware. Choosing which LPWAN-supported hardware to use often depends on the project’s needs. Therefore, we will explore both standalone transceivers and systems on a chip (SoCs) with LPWAN integration for LoRaWAN and Sigfox.
+
+## Transceivers
+For projects that want to add LPWAN capabilities without swapping out existing microcontrollers, one can choose to add an LPWAN transceiver. Below, we explore one option for both LoRa and Sigfox.
+
+### LoRa: Semtech SX127x
+The Semtech SX127x accomplishes all the goals of LPWAN offering a low current consumption of 9.9mA combined with an operating range of up to 10000 meters. This is accomplished via its built in +20dBm amplifier as well as a -148dBm sensitivity. To add this to an existing project the Semtech SX127x interfaces to a microcontroller via SPI. The wide range and low power draw makes it ideal for projects like long-range irrigation systems.
+
+![Semtech SX127x](https://www.semtech.com/uploads/products/SX1276RF1IAS_300x300px.png)
+
+### Sigfox: STMicroelectronics S2-LP
+The S2-LP offers similar performance to the Sx127x while working using Sigfox as opposed to LoRa. With a max current consumption of 8.6 mA during reception and a standby consumption of 500 nA, the S2-LP has a slightly lower power draw than the SX127x while having a slightly worse sensitivity of -130dBm. It also integrates using a 4 pin SPI interface, making it easier to add to existing projects.
+
+![STMicroelectronics S2-LP](https://ozrobotics.com/wp-content/uploads/2024/02/RadioControlli-1-rc-s2lp-434.jpg)
+
+### Choosing Between SX127x and S2-LP
+When deciding between the **SX127x** and **S2-LP**, one should consider which protocol best suits their needs:
+- **LoRaWAN** offers **a better range of data rates and larger data payloads**, making it more flexible, but it is more prone to interference and has slightly higher power consumption.
+- **Sigfox** has a **more rigid data structure** but **lower power consumption** and **better resistance to interference**.
+
+## LPWAN Integrated SoCs
+For new projects without existing microcontroller hardware, one might consider using an SoC with a built in LPWAN transceiver. This offers the benefit of making it easier to interface via LPWAN due to built in optimizations as well as better library support.
+
+### LoRa: STMicroelectronics STM32WL5x
+The STM32WL5x is an integrated SoC that offers LoRa support equipped with a 32-bit Arm Cortex -M4/M0 processor. Using an internal SPI interface, the built in RF module communicates with the dual core processor allowing for flexible division of processing power. Being compatible with all Arm software and development tools, the STM32WL5x offers an ideal platform to build LoRa enabled IoT devices. One of the main advantages of using an integrated SoC is they are often catered to applications that require LPWAN, notably low power consumption. The STM32WL5x only consumes <72 µA/MHz when active and 360 nA in standby. Overall, this package is great for those familiar with ARM architecture that need LoRa support. The STM32WL line also offers support for other LPWAN protocols making it easier to adapt.
+
+![STM32WL5x Development Board](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTG5F_bdnDW4b7GkKFpMKxS61Et_hASrbgWOMGfsLqUkog1k6NTkKUIQpNj9C5OK8V6tS8&usqp=CAU)
+
+
+### Sigfox: Uplynx XS8001-T-NG48NRYhttps://www.st.com/content/ccc/fragment/product_related/rpn_information/recommended_cards_logos/group0/13/bf/7e/b3/2d/39/4c/04/NUCLEO-WL55JC/files/NUCLEO-WL55JC.jpg/jcr:content/translations/en.NUCLEO-WL55JC.jpg)
+The Uplynx XS8001-T-NG48NRY offers slightly different architecture compared to the STM32WL5x. Rather than using an ARM based microcontroller, it uses an AndesCore 32bit MCU. The SoC boasts a 10-bit ADC as well GPIO pins that one can interface to via UART. While this chip offers fantastic performance, development may prove to be more difficult than with the STM based boards due to AndesCore MCUs having less community support.
+
+## Conclusion
+Overall, LPWAN is supported on a variety of hardware that can come in all in one package like the STM32WL5x or as a transceiver which one has to interface with themselves. When choosing hardware one should consider whether they are adding to an existing project or building a new project from scratch as well as consider which MCU architecture best suits their needs.
+
+
 # References
 [1] Wolbert, Derrick. “What is LPWAN? (low-power wide-area network)?” Hologram. Accessed: Nov. 1, 2024. [Online.] Available: https://www.hologram.io/blog/what-is-lpwan/
 
@@ -86,4 +125,10 @@ With a 1% duty cycle restriction for fairness and traffic regulation, devices ca
 [7] Blackman, James. “Three NB-IoT deployment models – and why NB-IoT performance is not what it should be.” RCR Wireless. Accessed: Nov. 1, 2024. [Online.] Available:
 https://www.rcrwireless.com/20190718/carriers/three-nb-iot-deployment-models
 
+
+# Extension References
+- [Semtech SX1276 Transceiver](https://www.mouser.com/new/semtech/semtech-sx1276-transceiver/)
+- [STMicroelectronics S2-LP](https://www.st.com/en/wireless-connectivity/s2-lp.html)
+- [STMicroelectronics STM32WL5x](https://www.st.com/en/microcontrollers-microprocessors/stm32wl5x.html)
+- [Uplynx XS8001-T SoC Datasheet](https://www.scribd.com/document/679032549/ESDS-UPLYNX-007-XS8001-T-SOC-Datasheet-v1-3)
 
