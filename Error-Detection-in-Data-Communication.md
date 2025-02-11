@@ -74,13 +74,15 @@ Suppose an error occurs during transmission, and the receiver gets 1110011 inste
 4. By correcting position 1 from 1 back to 0, the original message 0110011 is restored, corresponding to "1011".
 
 ## Advantages of Error Detection
-     * Greater Data Reliability: Error detection helps maintain the integrity of transmitted data, ensuring it remains accurate and free of errors so that the recipient receives exactly what the sender intended
-     * Optimized Network Performance: By identifying and isolating network issues that cause errors, error detection enhances overall network efficiency and minimizes downtime
-     * Stronger Data Security: Error detection also plays a role in safeguarding transmitted data, ensuring it remains unaltered and protected from tampering.
+* Greater Data Reliability: Error detection helps maintain the integrity of transmitted data, ensuring it remains accurate and free of errors so that the recipient receives exactly what the sender intended
+* Optimized Network Performance: By identifying and isolating network issues that cause errors, error detection enhances overall network efficiency and minimizes downtime
+* Stronger Data Security: Error detection also plays a role in safeguarding transmitted data, ensuring it remains unaltered and protected from tampering
+
 ## Disadvantages of Error Detection
-     * Increased Overhead: Implementing error detection consumes extra resources and processing power, potentially leading to higher network load, slower performance, and increased latency
-     * False Positives: Error detection systems may occasionally misidentify errors, triggering unnecessary data retransmissions and adding to network congestion
-     * Restricted Error Correction: While error detection can pinpoint errors, it does not fix them. The recipient must request a retransmission from the sender, causing potential delays and further network strain.
+* Increased Overhead: Implementing error detection consumes extra resources and processing power, potentially leading to higher network load, slower performance, and increased latency
+* False Positives: Error detection systems may occasionally misidentify errors, triggering unnecessary data retransmissions and adding to network congestion
+* Restricted Error Correction: While error detection can pinpoint errors, it does not fix them. The recipient must request a retransmission from the sender, causing potential delays and further network strain
+
 # References
 https://en.wikipedia.org/wiki/Parity_bit
 https://www.geeksforgeeks.org/error-detection-code-checksum/
