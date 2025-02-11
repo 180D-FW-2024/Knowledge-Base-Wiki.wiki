@@ -540,6 +540,7 @@ At this moment, speech recognition is mostly used in cases where the correct ide
 
 ### Sources
 (1) https://www.businessinsider.com/ai-chatbots-customer-service-call-center-annoying-problems-2024-11
+
 (2) https://interestingengineering.com/transportation/dangerous-touch-screen-in-cars
 
 
