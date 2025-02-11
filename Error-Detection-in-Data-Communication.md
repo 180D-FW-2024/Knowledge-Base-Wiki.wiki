@@ -29,7 +29,11 @@ A parity check works best when dealing with simple, single-bit errors, as it can
 ## Two-Dimensional Parity Check
 In a two-dimensional parity check, parity bits are computed for each row, similar to a basic parity check. Additionally, parity bits are determined for all columns, and both sets of parity bits are transmitted alongside the data. Upon reception, these parity bits are compared with those calculated from the received data to verify accuracy.
 
-![](https://drive.google.com/file/d/1CroymFC16Qh1R-dTlwLt-FmZK_jeUxuD/view?usp=share_link)
+### Advantages of Two-Dimensional Parity Check
+* In comparison to a single-dimensional parity check, a two-dimensional parity check can detect and correct all single bit errors
+* The two-dimensional parity check can also detect two or three bit errors that occur anywhere in the matrix
+
+
 
 
 
