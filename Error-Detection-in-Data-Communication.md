@@ -29,6 +29,10 @@ A parity check works best when dealing with simple, single-bit errors, as it can
 ## Two-Dimensional Parity Check
 In a two-dimensional parity check, parity bits are computed for each row, similar to a basic parity check. Additionally, parity bits are determined for all columns, and both sets of parity bits are transmitted alongside the data. Upon reception, these parity bits are compared with those calculated from the received data to verify accuracy.
 
+![](https://drive.google.com/file/d/1CroymFC16Qh1R-dTlwLt-FmZK_jeUxuD/view?usp=share_link)
+
+
+
 ## Checksum
 The checksum method helps ensure data integrity by adding a summary value to the end of a message, allowing the receiver to verify that the data has not been altered during transmission. In this method, the message is divided into smaller substrings of n bits, which are then summed together using one’s complement arithmetic—a method that simplifies binary addition by allowing carries to be added back to the result. The one’s complement of the resulting sum, called the checksum, is appended to the message as an n-bit value before transmission.
 
