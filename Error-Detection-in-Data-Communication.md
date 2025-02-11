@@ -19,12 +19,15 @@ A multiple-bit flip occurs when more than one bit in a message change during tra
 ![Burst Error](https://github.com/user-attachments/assets/a6417c4a-df75-4145-be89-4b4886926431)
 
 # Backward Error Detection
-## Parity Check
+## One-Dimensional Parity Check
 In a parity check, an additional bit (the parity bit) is appended to the message. This parity bit is set so that the total number of ones in the message is even. When the receiver counts the ones in the received message, if the total is even, it suggests either no error occurred or that an even number of bits flipped. If the count is odd, however, an error is flagged, and the message can be resent.
 
 ![Even Parity](https://github.com/user-attachments/assets/3c7c77b2-9a93-4a0f-bee6-59eb2e353432)
 
 A parity check works best when dealing with simple, single-bit errors, as it can easily detect them. However, if an even number of bits flip during transmission, the parity will still appear correct, and the error will go undetected. This limitation makes parity checks most suitable for detecting isolated errors in low-noise environments, where the likelihood of multiple-bit errors is minimal. Although parity checks were very widely used in the past for applications such as checking data on magnetic hard drives, they have fallen largely out of favor in modern computing. Instead, more robust methods such as checksums, and cyclic redundancy checks are used.
+
+## Two-Dimensional Parity Check
+In a two-dimensional parity check, parity bits are computed for each row, similar to a basic parity check. Additionally, parity bits are determined for all columns, and both sets of parity bits are transmitted alongside the data. Upon reception, these parity bits are compared with those calculated from the received data to verify accuracy.
 
 ## Checksum
 The checksum method helps ensure data integrity by adding a summary value to the end of a message, allowing the receiver to verify that the data has not been altered during transmission. In this method, the message is divided into smaller substrings of n bits, which are then summed together using one’s complement arithmetic—a method that simplifies binary addition by allowing carries to be added back to the result. The one’s complement of the resulting sum, called the checksum, is appended to the message as an n-bit value before transmission.
