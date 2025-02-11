@@ -3,15 +3,17 @@
 1. [Introduction](#introduction)
 2. [WLAN SoCs Overview](#wlan-socs-overview)
    - [What to Look for in WLAN SoCs](#what-to-look-for-in-wlan-socs)
-3. [Espressif Systems](#espressif-systems)
+3. [What is a SoC?](#What-is-a-SoC?)
+4. [Which Network Protocol Should I Use?](#Which-Network-Protocol-Should-I-Use?)
+5. [Espressif Systems](#espressif-systems)
    - [ESP8266 (ESP01)](#esp8266-esp01)
    - [ESP32 (ESP32-S3)](#esp32-esp32-s3)
    - [Other ESP Modules](#other-esp-modules)
-4. [Raspberry Pi Pico W](#raspberry-pi-pico-w)
-5. [Accessing the 5GHz Band](#accessing-the-5ghz-band)
+6. [Raspberry Pi Pico W](#raspberry-pi-pico-w)
+7. [Accessing the 5GHz Band](#accessing-the-5ghz-band)
    - [Realtek RTL8720DN](#realtek-rtl8720dn)
-6. [Conclusion](#conclusion)
-7. [References](#references)
+8. [Conclusion](#conclusion)
+9. [References](#references)
 
 # Introduction
 
@@ -20,6 +22,34 @@ With seemingly everything being connected via WiFi from your smartphone to your 
 WLAN SoCs in the context of this article will need to offer an all-in-one ability to communicate over IEEE 802.11 (WiFi) while having accessible GPIO pins for receiving and sending data as well as have an on-board MCU to handle all the computing required for a project. Ideally, one can have a complete project with the SoC in combination with a power source and all the IO devices like sensors/powered components.
 
 In this article, we will be looking at a variety of inexpensive WLAN SoCs and comparing them based on a variety of factors to help guide your decisions on your next IoT project focusing on cost and ease of access with a focus on SoCs for hobby level projects. (Prices are rough estimates looking at various vendors and are subject to change)
+
+# What is a SoC?
+
+A system on a chip packages the minimum requirements for a computer or electronic system: processing units (typically several), memory, and external interfaces (such as WiFi) to communicate with peripherals, all connected by an internal bus or network \[5\]. The term is broadly defined and encompasses many types of chips (such as application-specific integrated circuits (ASIC) that are optimized for a particular task or product), but this article focuses only on general-purpose SoCs, which are ideal for hobbyists.
+
+SoCs offer higher speed and power efficiency compared to multi-chip solutions. While individual MCUs are cheaper in regard to price and power, SoC compensate with increased functionality and efficiency and can handle more complex applications \[5\]. By physically shrinking the system onto a single chip, SoCs achieve better power efficiency and higher communication speeds between components \[5\]. SoCs also have more on-chip memory, which further reduces delay by minimizing the frequency that external memory needs to be used. These benefits lead to SoCs’ popularity and widespread adoption in mobile devices and IoT devices, the latter for which minimizing power consumption is particularly important. Additionally, SoCs hide the complexity of the components they encapsulate and provide a good starting point for projects to build on top of. Users do not need to worry over how to interface the individual components of the system and can treat the SoC as a black box.
+
+However, the tight integration of SoC components is also a drawback. This prepackaged system offers less flexibility because the components are not interchangeable, so issues with one component will likely require scrapping the whole system. The SoCs described here, however, are relatively cheap and thus easily replaceable.
+
+# Which Network Protocol Should I Use?
+
+WiFi is only one way for IoT devices to wirelessly communicate with each other or the cloud. Which choice of network standard(WiFi, Bluetooth, LoRaWAN, etc) depends on the use case. This article examines Bluetooth, another common standard for IoT networks that most readers have likely used, and when it may be more applicable than WiFi for local use cases. Of course, IoT devices that want to connect to the internet cannot use Bluetooth alone.
+
+Bluetooth and Bluetooth Low Energy (BLE) are wireless personal area networks. They have limited range and bandwidth compared to WiFi, but they are very energy efficient. Furthermore, Bluetooth offers more mobility, whereas WiFi devices are mostly limited to around the access points they were configured for. Bluetooth devices can then connect to the internet over WiFi using a hub or gateway. Bluetooth can also be used to determine the proximity of connected devices more accurately \[6\]. The below figure summarizes these points:
+
+| <a href="url"><img src="https://github.com/user-attachments/assets/477fa5c0-93ca-4627-a241-70588b3648ad" width="600" ></a> |
+|:--:| 
+| *Bluetooth vs WiFi for Local Connectivity \[6\]* |
+
+Based on these points, here is an example hobby project in which WiFi is preferred:
+
+* A home security camera that stores video footage off-device. It could utilize WiFi’s higher bandwidth to stream high quality video. Furthermore, the camera would remain mostly stationary and easily be powered by mains, compensating for WiFi’s increased power consumption.
+
+Here is an example where Bluetooth is more ideal:
+
+* A remote-controlled toy car that would only be used nearby the user. This car would not transfer much data other than steering commands, or possibly low-quality video, and thus fit within Bluetooth bandwidth constraints. Furthermore, it could sustain off of battery power and travel with the user as long as it stays close enough to the remote.
+
+If wifi sounds ideal for your project, then continue reading to learn the tradeoffs of various budget WLAN SoCs.
 
 # Espressif Systems
 
@@ -132,6 +162,10 @@ References:
 3: https://datasheets.raspberrypi.com/picow/pico-w-datasheet.pdf
 
 4: https://files.seeedstudio.com/products/102110419/Basic%20documents/UM0401_RTL872xD_Datasheet_v3.4_watermark.pdf
+
+5: https://anysilicon.com/what-is-a-system-on-chip-soc/
+
+6: https://www.pondiot.com/blog/bluetooth-vs-WiFi-for-iot-devices-making-the-right-choice
 
 
 
