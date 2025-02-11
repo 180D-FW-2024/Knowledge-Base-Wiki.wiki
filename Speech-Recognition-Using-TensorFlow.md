@@ -516,6 +516,27 @@ The speech recognition system described above provides a solid foundation for au
    *"Best Python Audio Libraries for Speech Recognition in 2023."* Deepgram, [https://deepgram.com/learn/best-python-audio-libraries-for-speech-recognition-in-2023](https://deepgram.com/learn/best-python-audio-libraries-for-speech-recognition-in-2023).
 
 
+# Wiki Addition: Applications of Real-Time Speech Recognition
 
+### By Brandon Sutton
+
+To extend Kimon’s exploration into the world of real-time speech recognition using tensor flow, I will now discuss some applications of this methodology. There are many ways that speech recognition can be used to bolster entire industries. From healthcare to automotive, speech recognition is already, or will soon become, indispensable.
+
+## Healthcare
+I have a friend that works as a medical scribe. He complains of long twelve-hour days spent writing non-stop. This is an incredibly inefficient system, as the entire job of the scribe is to take notes. In addition, it is very error-prone. A robust speech-recognition system would allow far more time for patient care, and reduce the frequency of errors.
+
+## Business
+Almost everyone has had a bad experience with customer support. The most common choice for companies was to use call centers in other countries where agents were meant to read off of a script. This oftentimes made it frustrating to establish a context for the conversation. Nowadays, most companies rely on a text-based AI solutions. This typically works much better, but service is best when it has a touch of humanity. Studies have shown that consumers have less trust for support labeled as “AI” (1). Using a speech-recognition frontend could reduce frustration by providing the illusion of humanity.
+
+## Automotive
+For many years, we had fantastic analog controls in our vehicles, with a plethora of knobs and buttons to use without ever needing to look. Now, cars have become glorified computers with all controls obscured by a menu on a digital touchscreen. This makes it very dangerous to adjust the volume or turn down the temperature, as the driver is forced to take his eyes off of the road (2). Speech recognition would enter the scene seamlessly, allowing drivers to keep their eyes on the road at all times. With the newest technology, drivers could even have full-blown conversations with their cars to keep awake on long drives.
+
+## Accessibility 
+Perhaps the most obvious use case for speech-recognition is for use by those who are visually impaired or unable to type. For example, a blind person could wear a device that allows them to interact with their environment in an auditory way. They could be made aware of hazards lying in their path, such as stairs, a skateboard, or even a busy street. It would be as if another person were guiding them. While this new technology may put service dogs out of a job, it has the potential to grant a new level of autonomy to people with disabilities.
+
+At this moment, speech recognition is mostly used in cases where the correct identification of a spoken word is NOT mission critical. Anyone who has owned an Amazon Alexa can attest that speech recognition is imperfect and mistakes are made constantly. Right now, speech recognition is not the answer if a person’s life is at risk, as in cases of accessibility. As AI continues to advance, we may look to a future where speech recognition can be trusted for daily use, even when accuracy is critical.
+
+(1) https://www.businessinsider.com/ai-chatbots-customer-service-call-center-annoying-problems-2024-11
+(2) https://interestingengineering.com/transportation/dangerous-touch-screen-in-cars
 
 
